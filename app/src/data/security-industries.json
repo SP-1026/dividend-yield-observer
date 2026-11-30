@@ -1,0 +1,2807 @@
+{
+  "generatedAt": "2026-11-27T13:08:00.295685+00:00",
+  "source": "https://www.csindex.com.cn/csindex-home/indexInfo/security-industry-search",
+  "classification": "CICS一级行业",
+  "records": {
+    "000001": {
+      "name": "平安银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "000026": {
+      "name": "飞亚达",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "000088": {
+      "name": "盐田港",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "000090": {
+      "name": "天健集团",
+      "industry": "房地产",
+      "industryEn": "Real Estate",
+      "subIndustry": "房地产",
+      "subIndustryEn": "Real Estate"
+    },
+    "000157": {
+      "name": "中联重科",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "0002.HK": {
+      "name": "中电控股",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "000333": {
+      "name": "美的集团",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "000408": {
+      "name": "藏格矿业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "000423": {
+      "name": "东阿阿胶",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "000425": {
+      "name": "徐工机械",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "000429": {
+      "name": "粤高速A",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "0005.HK": {
+      "name": "汇丰控股",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "000513": {
+      "name": "丽珠集团",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "000538": {
+      "name": "云南白药",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "000543": {
+      "name": "皖能电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "000550": {
+      "name": "江铃汽车",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "000589": {
+      "name": "贵州轮胎",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "000591": {
+      "name": "太阳能",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "0006.HK": {
+      "name": "电能实业",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "000612": {
+      "name": "焦作万方",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "000625": {
+      "name": "长安汽车",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "000651": {
+      "name": "格力电器",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "000672": {
+      "name": "上峰材料",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "非金属材料",
+      "subIndustryEn": "Non-metal Mining & Products"
+    },
+    "000708": {
+      "name": "中信特钢",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "钢铁",
+      "subIndustryEn": "Steel"
+    },
+    "000719": {
+      "name": "中原传媒",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "000731": {
+      "name": "四川美丰",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "000783": {
+      "name": "长江证券",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "资本市场",
+      "subIndustryEn": "Capital Markets"
+    },
+    "000786": {
+      "name": "北新建材",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "0008.HK": {
+      "name": "电讯盈科",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "000807": {
+      "name": "云铝股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "000830": {
+      "name": "鲁西化工",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "000848": {
+      "name": "承德露露",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "000858": {
+      "name": "五 粮 液",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "000878": {
+      "name": "云南铜业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "000895": {
+      "name": "双汇发展",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "000915": {
+      "name": "华特达因",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "000921": {
+      "name": "海信家电",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "000928": {
+      "name": "中钢国际",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "000933": {
+      "name": "神火股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "000975": {
+      "name": "山金国际",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "000983": {
+      "name": "山西焦煤",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "000987": {
+      "name": "越秀资本",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "其他金融",
+      "subIndustryEn": "Other Financials"
+    },
+    "000999": {
+      "name": "华润三九",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "001227": {
+      "name": "兰州银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "001316": {
+      "name": "润贝航科",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "商业服务与用品",
+      "subIndustryEn": "Commercial Services & Supplies"
+    },
+    "001872": {
+      "name": "招商港口",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "001965": {
+      "name": "招商公路",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "002003": {
+      "name": "伟星股份",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "002004": {
+      "name": "华邦健康",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "002007": {
+      "name": "华兰生物",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "002032": {
+      "name": "苏泊尔",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "002033": {
+      "name": "丽江股份",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "消费者服务",
+      "subIndustryEn": "Consumer Services"
+    },
+    "002043": {
+      "name": "兔宝宝",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "造纸与包装",
+      "subIndustryEn": "Paper & Packaging"
+    },
+    "002080": {
+      "name": "中材科技",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "非金属材料",
+      "subIndustryEn": "Non-metal Mining & Products"
+    },
+    "002128": {
+      "name": "电投能源",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "002154": {
+      "name": "报喜鸟",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "002216": {
+      "name": "三全食品",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "002233": {
+      "name": "塔牌集团",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "非金属材料",
+      "subIndustryEn": "Non-metal Mining & Products"
+    },
+    "002267": {
+      "name": "陕天然气",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "002332": {
+      "name": "仙琚制药",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "002352": {
+      "name": "顺丰控股",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "002367": {
+      "name": "康力电梯",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "002372": {
+      "name": "伟星新材",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "002415": {
+      "name": "海康威视",
+      "industry": "信息技术",
+      "industryEn": "Information Technology",
+      "subIndustry": "电子",
+      "subIndustryEn": "Electronics"
+    },
+    "002416": {
+      "name": "爱施德",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "零售业",
+      "subIndustryEn": "Retailing"
+    },
+    "002469": {
+      "name": "三维化学",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "002508": {
+      "name": "老板电器",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "002532": {
+      "name": "天山铝业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "002533": {
+      "name": "金杯电工",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "电力设备",
+      "subIndustryEn": "Electrical Equipment"
+    },
+    "002540": {
+      "name": "亚太科技",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "002555": {
+      "name": "三七互娱",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "002558": {
+      "name": "巨人网络",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "002563": {
+      "name": "森马服饰",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "002572": {
+      "name": "索菲亚",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "002582": {
+      "name": "好想你",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "002601": {
+      "name": "龙佰集团",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "002658": {
+      "name": "雪迪龙",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "环保",
+      "subIndustryEn": "Environmental Protection"
+    },
+    "002690": {
+      "name": "美亚光电",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "002737": {
+      "name": "葵花药业",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "002746": {
+      "name": "仙坛股份",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "农牧渔",
+      "subIndustryEn": "Agriculture, Animal Husbandry & Fishery"
+    },
+    "002756": {
+      "name": "永兴材料",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "钢铁",
+      "subIndustryEn": "Steel"
+    },
+    "002807": {
+      "name": "江阴银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "002833": {
+      "name": "弘亚数控",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "002839": {
+      "name": "张家港行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "002847": {
+      "name": "盐津铺子",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "002867": {
+      "name": "周大生",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "002884": {
+      "name": "凌霄泵业",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "002895": {
+      "name": "川恒股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "002958": {
+      "name": "青农商行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "002966": {
+      "name": "苏州银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "003000": {
+      "name": "劲仔食品",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "0038.HK": {
+      "name": "第一拖拉机股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "003816": {
+      "name": "中国广核",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "0135.HK": {
+      "name": "昆仑能源",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "0144.HK": {
+      "name": "招商局港口",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "0220.HK": {
+      "name": "统一企业中国",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "0257.HK": {
+      "name": "光大环境",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "环保",
+      "subIndustryEn": "Environmental Protection"
+    },
+    "0267.HK": {
+      "name": "中信股份",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "其他金融",
+      "subIndustryEn": "Other Financials"
+    },
+    "0270.HK": {
+      "name": "粤海投资",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "0288.HK": {
+      "name": "万洲国际",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "0297.HK": {
+      "name": "中化化肥",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "0316.HK": {
+      "name": "东方海外国际",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "0371.HK": {
+      "name": "北控水务集团",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "0386.HK": {
+      "name": "中国石油化工股份",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "0390.HK": {
+      "name": "中国中铁",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "0506.HK": {
+      "name": "中国食品",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "0512.HK": {
+      "name": "远大医药",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "0551.HK": {
+      "name": "裕元集团",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "0552.HK": {
+      "name": "中国通信服务",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "通信设备及技术服务",
+      "subIndustryEn": "Communication Equipment & Technical Services"
+    },
+    "0598.HK": {
+      "name": "中国外运",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "0728.HK": {
+      "name": "中国电信",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "0762.HK": {
+      "name": "中国联通",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "0788.HK": {
+      "name": "中国铁塔",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "通信设备及技术服务",
+      "subIndustryEn": "Communication Equipment & Technical Services"
+    },
+    "0836.HK": {
+      "name": "华润电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "0857.HK": {
+      "name": "中国石油股份",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "0867.HK": {
+      "name": "康哲药业",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "0883.HK": {
+      "name": "中国海洋石油",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "0916.HK": {
+      "name": "龙源电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "0934.HK": {
+      "name": "中石化冠德",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "0939.HK": {
+      "name": "建设银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "0941.HK": {
+      "name": "中国移动",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "0998.HK": {
+      "name": "中信银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "1044.HK": {
+      "name": "恒安国际",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "家庭与个人用品",
+      "subIndustryEn": "Household & Personal Products"
+    },
+    "1071.HK": {
+      "name": "华电国际电力股份",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "1072.HK": {
+      "name": "东方电气",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "电力设备",
+      "subIndustryEn": "Electrical Equipment"
+    },
+    "1088.HK": {
+      "name": "中国神华",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "1093.HK": {
+      "name": "石药集团",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "1099.HK": {
+      "name": "国药控股",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "1109.HK": {
+      "name": "华润置地",
+      "industry": "房地产",
+      "industryEn": "Real Estate",
+      "subIndustry": "房地产",
+      "subIndustryEn": "Real Estate"
+    },
+    "1138.HK": {
+      "name": "中远海能",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "1157.HK": {
+      "name": "中联重科",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "1171.HK": {
+      "name": "兖矿能源",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "1186.HK": {
+      "name": "中国铁建",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "1193.HK": {
+      "name": "华润燃气",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "1199.HK": {
+      "name": "中远海运港口",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "1258.HK": {
+      "name": "中国有色矿业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "1288.HK": {
+      "name": "农业银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "1308.HK": {
+      "name": "海丰国际",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "1310.HK": {
+      "name": "香港宽频",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "1336.HK": {
+      "name": "新华保险",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "保险",
+      "subIndustryEn": "Insurance"
+    },
+    "1339.HK": {
+      "name": "中国人民保险集团",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "保险",
+      "subIndustryEn": "Insurance"
+    },
+    "1368.HK": {
+      "name": "特步国际",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "1378.HK": {
+      "name": "中国宏桥",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "1398.HK": {
+      "name": "工商银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "1618.HK": {
+      "name": "中国中冶",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "1658.HK": {
+      "name": "邮储银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "1766.HK": {
+      "name": "中国中车",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "1800.HK": {
+      "name": "中国交通建设",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "1811.HK": {
+      "name": "中广核新能源",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "1816.HK": {
+      "name": "中广核电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "1876.HK": {
+      "name": "百威亚太",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "1883.HK": {
+      "name": "中信国际电讯",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "1898.HK": {
+      "name": "中煤能源",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "1908.HK": {
+      "name": "建发国际集团",
+      "industry": "房地产",
+      "industryEn": "Real Estate",
+      "subIndustry": "房地产",
+      "subIndustryEn": "Real Estate"
+    },
+    "1919.HK": {
+      "name": "中远海控",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "1988.HK": {
+      "name": "民生银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "2313.HK": {
+      "name": "申洲国际",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "2328.HK": {
+      "name": "中国财险",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "保险",
+      "subIndustryEn": "Insurance"
+    },
+    "2380.HK": {
+      "name": "中国电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "2386.HK": {
+      "name": "中石化炼化工程",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "2388.HK": {
+      "name": "中银香港",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "2600.HK": {
+      "name": "中国铝业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "2666.HK": {
+      "name": "环球医疗",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "2866.HK": {
+      "name": "中远海发",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "300406": {
+      "name": "九强生物",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "300453": {
+      "name": "三鑫医疗",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "300628": {
+      "name": "亿联网络",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "通信设备及技术服务",
+      "subIndustryEn": "Communication Equipment & Technical Services"
+    },
+    "300770": {
+      "name": "新媒股份",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "300832": {
+      "name": "新产业",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "301109": {
+      "name": "军信股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "环保",
+      "subIndustryEn": "Environmental Protection"
+    },
+    "3311.HK": {
+      "name": "中国建筑国际",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "3320.HK": {
+      "name": "华润医药",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "3323.HK": {
+      "name": "中国建材",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "非金属材料",
+      "subIndustryEn": "Non-metal Mining & Products"
+    },
+    "3328.HK": {
+      "name": "交通银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "3360.HK": {
+      "name": "远东宏信",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "其他金融",
+      "subIndustryEn": "Other Financials"
+    },
+    "3606.HK": {
+      "name": "福耀玻璃",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "3618.HK": {
+      "name": "重庆农村商业银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "3808.HK": {
+      "name": "中国重汽",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "3877.HK": {
+      "name": "中国船舶租赁",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "3898.HK": {
+      "name": "时代电气",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "3933.HK": {
+      "name": "联邦制药",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "3939.HK": {
+      "name": "万国黄金集团",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "3968.HK": {
+      "name": "招商银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "3969.HK": {
+      "name": "中国通号",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "3988.HK": {
+      "name": "中国银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "3996.HK": {
+      "name": "中国能源建设",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "3998.HK": {
+      "name": "波司登",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "600000": {
+      "name": "浦发银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "600004": {
+      "name": "白云机场",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600007": {
+      "name": "中国国贸",
+      "industry": "房地产",
+      "industryEn": "Real Estate",
+      "subIndustry": "房地产",
+      "subIndustryEn": "Real Estate"
+    },
+    "600008": {
+      "name": "首创环保",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600012": {
+      "name": "皖通高速",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600015": {
+      "name": "华夏银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "600016": {
+      "name": "民生银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "600018": {
+      "name": "上港集团",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600019": {
+      "name": "宝钢股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "钢铁",
+      "subIndustryEn": "Steel"
+    },
+    "600021": {
+      "name": "上海电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600023": {
+      "name": "浙能电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600026": {
+      "name": "中远海能",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600027": {
+      "name": "华电国际",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600028": {
+      "name": "中国石化",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600035": {
+      "name": "楚天高速",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600036": {
+      "name": "招商银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "600039": {
+      "name": "四川路桥",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "600048": {
+      "name": "保利发展",
+      "industry": "房地产",
+      "industryEn": "Real Estate",
+      "subIndustry": "房地产",
+      "subIndustryEn": "Real Estate"
+    },
+    "600050": {
+      "name": "中国联通",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "600057": {
+      "name": "厦门象屿",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600064": {
+      "name": "南京高科",
+      "industry": "房地产",
+      "industryEn": "Real Estate",
+      "subIndustry": "房地产",
+      "subIndustryEn": "Real Estate"
+    },
+    "600066": {
+      "name": "宇通客车",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "600085": {
+      "name": "同仁堂",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600096": {
+      "name": "云天化",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "600123": {
+      "name": "兰花科创",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600132": {
+      "name": "重庆啤酒",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "600153": {
+      "name": "建发股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600176": {
+      "name": "中国巨石",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "非金属材料",
+      "subIndustryEn": "Non-metal Mining & Products"
+    },
+    "600177": {
+      "name": "雅戈尔",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "600183": {
+      "name": "生益科技",
+      "industry": "信息技术",
+      "industryEn": "Information Technology",
+      "subIndustry": "电子",
+      "subIndustryEn": "Electronics"
+    },
+    "600188": {
+      "name": "兖矿能源",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600210": {
+      "name": "紫江企业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "造纸与包装",
+      "subIndustryEn": "Paper & Packaging"
+    },
+    "600236": {
+      "name": "桂冠电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600256": {
+      "name": "广汇能源",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600273": {
+      "name": "嘉化能源",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "600282": {
+      "name": "南钢股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "钢铁",
+      "subIndustryEn": "Steel"
+    },
+    "600285": {
+      "name": "羚锐制药",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600295": {
+      "name": "鄂尔多斯",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "钢铁",
+      "subIndustryEn": "Steel"
+    },
+    "600328": {
+      "name": "中盐化工",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "600329": {
+      "name": "达仁堂",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600332": {
+      "name": "白云山",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600348": {
+      "name": "华阳股份",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600350": {
+      "name": "山东高速",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600351": {
+      "name": "亚宝药业",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600352": {
+      "name": "浙江龙盛",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "600373": {
+      "name": "中文传媒",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "600377": {
+      "name": "宁沪高速",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600398": {
+      "name": "海澜之家",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "600415": {
+      "name": "小商品城",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "商业服务与用品",
+      "subIndustryEn": "Commercial Services & Supplies"
+    },
+    "600428": {
+      "name": "中远海特",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600461": {
+      "name": "洪城环境",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600480": {
+      "name": "凌云股份",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "600489": {
+      "name": "中金黄金",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "600496": {
+      "name": "精工钢构",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "600497": {
+      "name": "驰宏锌锗",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "600502": {
+      "name": "安徽建工",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "600508": {
+      "name": "上海能源",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600511": {
+      "name": "国药股份",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "600519": {
+      "name": "贵州茅台",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "600529": {
+      "name": "山东药玻",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "600535": {
+      "name": "天士力",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600546": {
+      "name": "山煤国际",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600566": {
+      "name": "济川药业",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600572": {
+      "name": "康恩贝",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600582": {
+      "name": "天地科技",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "600583": {
+      "name": "海油工程",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600585": {
+      "name": "海螺水泥",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "非金属材料",
+      "subIndustryEn": "Non-metal Mining & Products"
+    },
+    "600600": {
+      "name": "青岛啤酒",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "600612": {
+      "name": "老凤祥",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "600642": {
+      "name": "申能股份",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600674": {
+      "name": "川投能源",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600690": {
+      "name": "海尔智家",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "600694": {
+      "name": "大商股份",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "零售业",
+      "subIndustryEn": "Retailing"
+    },
+    "600704": {
+      "name": "物产中大",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600710": {
+      "name": "苏美达",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "商业服务与用品",
+      "subIndustryEn": "Commercial Services & Supplies"
+    },
+    "600729": {
+      "name": "重百集团",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "零售业",
+      "subIndustryEn": "Retailing"
+    },
+    "600737": {
+      "name": "中粮糖业",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "600741": {
+      "name": "华域汽车",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "600750": {
+      "name": "华润江中",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医药",
+      "subIndustryEn": "Pharmaceuticals"
+    },
+    "600755": {
+      "name": "厦门国贸",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "600757": {
+      "name": "长江传媒",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "600795": {
+      "name": "国电电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600803": {
+      "name": "新奥股份",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600809": {
+      "name": "山西汾酒",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "600820": {
+      "name": "隧道股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "600845": {
+      "name": "宝信软件",
+      "industry": "信息技术",
+      "industryEn": "Information Technology",
+      "subIndustry": "计算机",
+      "subIndustryEn": "Computers"
+    },
+    "600863": {
+      "name": "华能蒙电",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600873": {
+      "name": "梅花生物",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "农牧渔",
+      "subIndustryEn": "Agriculture, Animal Husbandry & Fishery"
+    },
+    "600875": {
+      "name": "东方电气",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "电力设备",
+      "subIndustryEn": "Electrical Equipment"
+    },
+    "600886": {
+      "name": "国投电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600887": {
+      "name": "伊利股份",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "600900": {
+      "name": "长江电力",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "600901": {
+      "name": "江苏金租",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "其他金融",
+      "subIndustryEn": "Other Financials"
+    },
+    "600908": {
+      "name": "无锡银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "600916": {
+      "name": "中国黄金",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "600919": {
+      "name": "江苏银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "600926": {
+      "name": "杭州银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "600938": {
+      "name": "中国海油",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600941": {
+      "name": "中国移动",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "600968": {
+      "name": "海油发展",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600970": {
+      "name": "中材国际",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "600971": {
+      "name": "恒源煤电",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600985": {
+      "name": "淮北矿业",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600997": {
+      "name": "开滦股份",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "600998": {
+      "name": "九州通",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "600999": {
+      "name": "招商证券",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "资本市场",
+      "subIndustryEn": "Capital Markets"
+    },
+    "601000": {
+      "name": "唐山港",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601001": {
+      "name": "晋控煤业",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601006": {
+      "name": "大秦铁路",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601009": {
+      "name": "南京银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601018": {
+      "name": "宁波港",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601019": {
+      "name": "山东出版",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "601077": {
+      "name": "渝农商行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601083": {
+      "name": "锦江航运",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601088": {
+      "name": "中国神华",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601098": {
+      "name": "中南传媒",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "601101": {
+      "name": "昊华能源",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601107": {
+      "name": "四川成渝",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601126": {
+      "name": "四方股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "电力设备",
+      "subIndustryEn": "Electrical Equipment"
+    },
+    "601128": {
+      "name": "常熟银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601166": {
+      "name": "兴业银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601168": {
+      "name": "西部矿业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "601169": {
+      "name": "北京银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601186": {
+      "name": "中国铁建",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "601187": {
+      "name": "厦门银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601216": {
+      "name": "君正集团",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "601225": {
+      "name": "陕西煤业",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601229": {
+      "name": "上海银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601288": {
+      "name": "农业银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601298": {
+      "name": "青岛港",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601318": {
+      "name": "中国平安",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "保险",
+      "subIndustryEn": "Insurance"
+    },
+    "601328": {
+      "name": "交通银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601336": {
+      "name": "新华保险",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "保险",
+      "subIndustryEn": "Insurance"
+    },
+    "601339": {
+      "name": "百隆东方",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "601369": {
+      "name": "陕鼓动力",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "601390": {
+      "name": "中国中铁",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "601398": {
+      "name": "工商银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601528": {
+      "name": "瑞丰银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601566": {
+      "name": "九牧王",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "601568": {
+      "name": "北元化工",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "601577": {
+      "name": "长沙银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601598": {
+      "name": "中国外运",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601600": {
+      "name": "中国铝业",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "601607": {
+      "name": "上海医药",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "601658": {
+      "name": "邮储银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601665": {
+      "name": "齐鲁银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601666": {
+      "name": "平煤股份",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601668": {
+      "name": "中国建筑",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "601699": {
+      "name": "潞安环能",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601717": {
+      "name": "中创智领",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "601728": {
+      "name": "中国电信",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "电信服务",
+      "subIndustryEn": "Telecom Services"
+    },
+    "601766": {
+      "name": "中国中车",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "601800": {
+      "name": "中国交建",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "建筑装饰",
+      "subIndustryEn": "Construction & Decoration"
+    },
+    "601816": {
+      "name": "京沪高铁",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601818": {
+      "name": "光大银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601825": {
+      "name": "沪农商行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601838": {
+      "name": "成都银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601857": {
+      "name": "中国石油",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601860": {
+      "name": "紫金银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601872": {
+      "name": "招商轮船",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601898": {
+      "name": "中煤能源",
+      "industry": "能源",
+      "industryEn": "Energy",
+      "subIndustry": "能源",
+      "subIndustryEn": "Energy"
+    },
+    "601916": {
+      "name": "浙商银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601919": {
+      "name": "中远海控",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "601921": {
+      "name": "浙版传媒",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "601928": {
+      "name": "凤凰传媒",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "传媒",
+      "subIndustryEn": "Media"
+    },
+    "601939": {
+      "name": "建设银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601958": {
+      "name": "金钼股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "601963": {
+      "name": "重庆银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601985": {
+      "name": "中国核电",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "601988": {
+      "name": "中国银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601997": {
+      "name": "贵阳银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "601998": {
+      "name": "中信银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "603013": {
+      "name": "亚普股份",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "603025": {
+      "name": "大豪科技",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "603128": {
+      "name": "华贸物流",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "603132": {
+      "name": "金徽股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "有色金属",
+      "subIndustryEn": "Non-ferrous Metals"
+    },
+    "603165": {
+      "name": "荣晟环保",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "造纸与包装",
+      "subIndustryEn": "Paper & Packaging"
+    },
+    "603167": {
+      "name": "渤海轮渡",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "603195": {
+      "name": "公牛集团",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "603288": {
+      "name": "海天味业",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "603317": {
+      "name": "天味食品",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "603323": {
+      "name": "苏农银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "603368": {
+      "name": "柳药集团",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "603508": {
+      "name": "思维列控",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "603565": {
+      "name": "中谷物流",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "603658": {
+      "name": "安图生物",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "603706": {
+      "name": "东方环宇",
+      "industry": "公用事业",
+      "industryEn": "Utilities",
+      "subIndustry": "公用事业",
+      "subIndustryEn": "Utilities"
+    },
+    "603788": {
+      "name": "宁波高发",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "乘用车及零部件",
+      "subIndustryEn": "Passenger Vehicles & Auto Parts"
+    },
+    "603816": {
+      "name": "顾家家居",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "603855": {
+      "name": "华荣股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "603871": {
+      "name": "嘉友国际",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "603883": {
+      "name": "老百姓",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "603886": {
+      "name": "元祖股份",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "603899": {
+      "name": "晨光股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "商业服务与用品",
+      "subIndustryEn": "Commercial Services & Supplies"
+    },
+    "603948": {
+      "name": "建业股份",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "化工",
+      "subIndustryEn": "Chemicals"
+    },
+    "603967": {
+      "name": "中创物流",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "交通运输",
+      "subIndustryEn": "Transportation"
+    },
+    "605099": {
+      "name": "共创草坪",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "商业服务与用品",
+      "subIndustryEn": "Commercial Services & Supplies"
+    },
+    "605118": {
+      "name": "力鼎光电",
+      "industry": "信息技术",
+      "industryEn": "Information Technology",
+      "subIndustry": "电子",
+      "subIndustryEn": "Electronics"
+    },
+    "605338": {
+      "name": "巴比食品",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "605377": {
+      "name": "华旺科技",
+      "industry": "原材料",
+      "industryEn": "Materials",
+      "subIndustry": "造纸与包装",
+      "subIndustryEn": "Paper & Packaging"
+    },
+    "605599": {
+      "name": "菜百股份",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "纺织服装与珠宝",
+      "subIndustryEn": "Textiles, Apparel & Jewellery"
+    },
+    "6110.HK": {
+      "name": "滔搏",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "零售业",
+      "subIndustryEn": "Retailing"
+    },
+    "6186.HK": {
+      "name": "中国飞鹤",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    },
+    "6690.HK": {
+      "name": "海尔智家",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "耐用消费品",
+      "subIndustryEn": "Household Durables"
+    },
+    "6818.HK": {
+      "name": "中国光大银行",
+      "industry": "金融",
+      "industryEn": "Financials",
+      "subIndustry": "银行",
+      "subIndustryEn": "Banks"
+    },
+    "6862.HK": {
+      "name": "海底捞",
+      "industry": "可选消费",
+      "industryEn": "Consumer Discretionary",
+      "subIndustry": "消费者服务",
+      "subIndustryEn": "Consumer Services"
+    },
+    "6869.HK": {
+      "name": "长飞光纤光缆",
+      "industry": "通信服务",
+      "industryEn": "Communication Services",
+      "subIndustry": "通信设备及技术服务",
+      "subIndustryEn": "Communication Equipment & Technical Services"
+    },
+    "688009": {
+      "name": "中国通号",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "688188": {
+      "name": "柏楚电子",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "688580": {
+      "name": "伟思医疗",
+      "industry": "医药卫生",
+      "industryEn": "Health Care",
+      "subIndustry": "医疗",
+      "subIndustryEn": "Medical Treatment"
+    },
+    "920509": {
+      "name": "同惠电子",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "920599": {
+      "name": "同力股份",
+      "industry": "工业",
+      "industryEn": "Industrials",
+      "subIndustry": "机械制造",
+      "subIndustryEn": "Machinery"
+    },
+    "9985.HK": {
+      "name": "卫龙美味",
+      "industry": "主要消费",
+      "industryEn": "Consumer Staples",
+      "subIndustry": "食品、饮料与烟草",
+      "subIndustryEn": "Food, Beverage & Tobacco"
+    }
+  }
+}

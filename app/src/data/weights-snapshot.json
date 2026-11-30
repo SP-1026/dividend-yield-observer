@@ -1,0 +1,7839 @@
+{
+  "generatedAt": "2026-11-13T13:45:45.232Z",
+  "source": "中证指数有限公司官方成分权重文件",
+  "records": [
+    {
+      "code": "000015",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 1.634
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 1.609
+        },
+        {
+          "code": "600039",
+          "quoteCode": "600039",
+          "market": 1,
+          "name": "四川路桥",
+          "weight": 1.69
+        },
+        {
+          "code": "600096",
+          "quoteCode": "600096",
+          "market": 1,
+          "name": "云天化",
+          "weight": 1.238
+        },
+        {
+          "code": "600123",
+          "quoteCode": "600123",
+          "market": 1,
+          "name": "兰花科创",
+          "weight": 0.907
+        },
+        {
+          "code": "600153",
+          "quoteCode": "600153",
+          "market": 1,
+          "name": "建发股份",
+          "weight": 1.759
+        },
+        {
+          "code": "600177",
+          "quoteCode": "600177",
+          "market": 1,
+          "name": "雅戈尔",
+          "weight": 2.204
+        },
+        {
+          "code": "600188",
+          "quoteCode": "600188",
+          "market": 1,
+          "name": "兖矿能源",
+          "weight": 3.068
+        },
+        {
+          "code": "600256",
+          "quoteCode": "600256",
+          "market": 1,
+          "name": "广汇能源",
+          "weight": 3.926
+        },
+        {
+          "code": "600282",
+          "quoteCode": "600282",
+          "market": 1,
+          "name": "南钢股份",
+          "weight": 1.338
+        },
+        {
+          "code": "600295",
+          "quoteCode": "600295",
+          "market": 1,
+          "name": "鄂尔多斯",
+          "weight": 2.79
+        },
+        {
+          "code": "600350",
+          "quoteCode": "600350",
+          "market": 1,
+          "name": "山东高速",
+          "weight": 1.863
+        },
+        {
+          "code": "600398",
+          "quoteCode": "600398",
+          "market": 1,
+          "name": "海澜之家",
+          "weight": 1.792
+        },
+        {
+          "code": "600546",
+          "quoteCode": "600546",
+          "market": 1,
+          "name": "山煤国际",
+          "weight": 2.842
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.223
+        },
+        {
+          "code": "600755",
+          "quoteCode": "600755",
+          "market": 1,
+          "name": "厦门国贸",
+          "weight": 1.485
+        },
+        {
+          "code": "600901",
+          "quoteCode": "600901",
+          "market": 1,
+          "name": "江苏金租",
+          "weight": 2.056
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 2.174
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 1.989
+        },
+        {
+          "code": "600971",
+          "quoteCode": "600971",
+          "market": 1,
+          "name": "恒源煤电",
+          "weight": 1.028
+        },
+        {
+          "code": "600985",
+          "quoteCode": "600985",
+          "market": 1,
+          "name": "淮北矿业",
+          "weight": 2.476
+        },
+        {
+          "code": "600997",
+          "quoteCode": "600997",
+          "market": 1,
+          "name": "开滦股份",
+          "weight": 0.805
+        },
+        {
+          "code": "601000",
+          "quoteCode": "601000",
+          "market": 1,
+          "name": "唐山港",
+          "weight": 1.911
+        },
+        {
+          "code": "601001",
+          "quoteCode": "601001",
+          "market": 1,
+          "name": "晋控煤业",
+          "weight": 1.873
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 1.407
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 1.746
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 1.943
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 2.085
+        },
+        {
+          "code": "601166",
+          "quoteCode": "601166",
+          "market": 1,
+          "name": "兴业银行",
+          "weight": 1.683
+        },
+        {
+          "code": "601168",
+          "quoteCode": "601168",
+          "market": 1,
+          "name": "西部矿业",
+          "weight": 2.234
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 1.764
+        },
+        {
+          "code": "601225",
+          "quoteCode": "601225",
+          "market": 1,
+          "name": "陕西煤业",
+          "weight": 2.859
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 1.713
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 1.51
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 1.909
+        },
+        {
+          "code": "601339",
+          "quoteCode": "601339",
+          "market": 1,
+          "name": "百隆东方",
+          "weight": 1.165
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 1.754
+        },
+        {
+          "code": "601666",
+          "quoteCode": "601666",
+          "market": 1,
+          "name": "平煤股份",
+          "weight": 2.453
+        },
+        {
+          "code": "601699",
+          "quoteCode": "601699",
+          "market": 1,
+          "name": "潞安环能",
+          "weight": 2.888
+        },
+        {
+          "code": "601717",
+          "quoteCode": "601717",
+          "market": 1,
+          "name": "中创智领",
+          "weight": 0.998
+        },
+        {
+          "code": "601818",
+          "quoteCode": "601818",
+          "market": 1,
+          "name": "光大银行",
+          "weight": 1.406
+        },
+        {
+          "code": "601825",
+          "quoteCode": "601825",
+          "market": 1,
+          "name": "沪农商行",
+          "weight": 1.503
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 1.994
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 2.63
+        },
+        {
+          "code": "601916",
+          "quoteCode": "601916",
+          "market": 1,
+          "name": "浙商银行",
+          "weight": 1.638
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 5.574
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 1.935
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 1.915
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 1.904
+        },
+        {
+          "code": "603565",
+          "quoteCode": "603565",
+          "market": 1,
+          "name": "中谷物流",
+          "weight": 3.71
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/000015closeweight.xls"
+    },
+    {
+      "code": "000151",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 2.585
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 2.545
+        },
+        {
+          "code": "600039",
+          "quoteCode": "600039",
+          "market": 1,
+          "name": "四川路桥",
+          "weight": 2.673
+        },
+        {
+          "code": "600123",
+          "quoteCode": "600123",
+          "market": 1,
+          "name": "兰花科创",
+          "weight": 2.692
+        },
+        {
+          "code": "600153",
+          "quoteCode": "600153",
+          "market": 1,
+          "name": "建发股份",
+          "weight": 2.783
+        },
+        {
+          "code": "600188",
+          "quoteCode": "600188",
+          "market": 1,
+          "name": "兖矿能源",
+          "weight": 4.854
+        },
+        {
+          "code": "600282",
+          "quoteCode": "600282",
+          "market": 1,
+          "name": "南钢股份",
+          "weight": 2.117
+        },
+        {
+          "code": "600546",
+          "quoteCode": "600546",
+          "market": 1,
+          "name": "山煤国际",
+          "weight": 4.496
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.935
+        },
+        {
+          "code": "600755",
+          "quoteCode": "600755",
+          "market": 1,
+          "name": "厦门国贸",
+          "weight": 2.349
+        },
+        {
+          "code": "600901",
+          "quoteCode": "600901",
+          "market": 1,
+          "name": "江苏金租",
+          "weight": 3.253
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 3.44
+        },
+        {
+          "code": "600971",
+          "quoteCode": "600971",
+          "market": 1,
+          "name": "恒源煤电",
+          "weight": 4.381
+        },
+        {
+          "code": "600985",
+          "quoteCode": "600985",
+          "market": 1,
+          "name": "淮北矿业",
+          "weight": 3.916
+        },
+        {
+          "code": "600997",
+          "quoteCode": "600997",
+          "market": 1,
+          "name": "开滦股份",
+          "weight": 2.353
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 2.225
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 3.074
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 3.299
+        },
+        {
+          "code": "601166",
+          "quoteCode": "601166",
+          "market": 1,
+          "name": "兴业银行",
+          "weight": 2.662
+        },
+        {
+          "code": "601168",
+          "quoteCode": "601168",
+          "market": 1,
+          "name": "西部矿业",
+          "weight": 3.534
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 2.79
+        },
+        {
+          "code": "601225",
+          "quoteCode": "601225",
+          "market": 1,
+          "name": "陕西煤业",
+          "weight": 4.522
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 2.71
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 3.02
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 2.776
+        },
+        {
+          "code": "601666",
+          "quoteCode": "601666",
+          "market": 1,
+          "name": "平煤股份",
+          "weight": 3.881
+        },
+        {
+          "code": "601699",
+          "quoteCode": "601699",
+          "market": 1,
+          "name": "潞安环能",
+          "weight": 4.569
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 3.155
+        },
+        {
+          "code": "601916",
+          "quoteCode": "601916",
+          "market": 1,
+          "name": "浙商银行",
+          "weight": 2.591
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 8.819
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/000151closeweight.xls"
+    },
+    {
+      "code": "000821",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000001",
+          "quoteCode": "000001",
+          "market": 0,
+          "name": "平安银行",
+          "weight": 1.821
+        },
+        {
+          "code": "000157",
+          "quoteCode": "000157",
+          "market": 0,
+          "name": "中联重科",
+          "weight": 1.168
+        },
+        {
+          "code": "000333",
+          "quoteCode": "000333",
+          "market": 0,
+          "name": "美的集团",
+          "weight": 1.74
+        },
+        {
+          "code": "000408",
+          "quoteCode": "000408",
+          "market": 0,
+          "name": "藏格矿业",
+          "weight": 1.943
+        },
+        {
+          "code": "000425",
+          "quoteCode": "000425",
+          "market": 0,
+          "name": "徐工机械",
+          "weight": 0.845
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 2.142
+        },
+        {
+          "code": "000708",
+          "quoteCode": "000708",
+          "market": 0,
+          "name": "中信特钢",
+          "weight": 1.308
+        },
+        {
+          "code": "000895",
+          "quoteCode": "000895",
+          "market": 0,
+          "name": "双汇发展",
+          "weight": 2.032
+        },
+        {
+          "code": "001965",
+          "quoteCode": "001965",
+          "market": 0,
+          "name": "招商公路",
+          "weight": 1.608
+        },
+        {
+          "code": "300628",
+          "quoteCode": "300628",
+          "market": 0,
+          "name": "亿联网络",
+          "weight": 1.383
+        },
+        {
+          "code": "600000",
+          "quoteCode": "600000",
+          "market": 1,
+          "name": "浦发银行",
+          "weight": 1.495
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 1.996
+        },
+        {
+          "code": "600016",
+          "quoteCode": "600016",
+          "market": 1,
+          "name": "民生银行",
+          "weight": 1.833
+        },
+        {
+          "code": "600019",
+          "quoteCode": "600019",
+          "market": 1,
+          "name": "宝钢股份",
+          "weight": 1.515
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 2.338
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 2.071
+        },
+        {
+          "code": "600039",
+          "quoteCode": "600039",
+          "market": 1,
+          "name": "四川路桥",
+          "weight": 2.227
+        },
+        {
+          "code": "600188",
+          "quoteCode": "600188",
+          "market": 1,
+          "name": "兖矿能源",
+          "weight": 1.967
+        },
+        {
+          "code": "600585",
+          "quoteCode": "600585",
+          "market": 1,
+          "name": "海螺水泥",
+          "weight": 1.369
+        },
+        {
+          "code": "600741",
+          "quoteCode": "600741",
+          "market": 1,
+          "name": "华域汽车",
+          "weight": 1.558
+        },
+        {
+          "code": "600887",
+          "quoteCode": "600887",
+          "market": 1,
+          "name": "伊利股份",
+          "weight": 1.694
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 2.378
+        },
+        {
+          "code": "600926",
+          "quoteCode": "600926",
+          "market": 1,
+          "name": "杭州银行",
+          "weight": 1.458
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 1.854
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 1.581
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 1.852
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 2.134
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 2.246
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 2.411
+        },
+        {
+          "code": "601166",
+          "quoteCode": "601166",
+          "market": 1,
+          "name": "兴业银行",
+          "weight": 2.327
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 2.317
+        },
+        {
+          "code": "601225",
+          "quoteCode": "601225",
+          "market": 1,
+          "name": "陕西煤业",
+          "weight": 2.739
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 2.158
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 2.153
+        },
+        {
+          "code": "601318",
+          "quoteCode": "601318",
+          "market": 1,
+          "name": "中国平安",
+          "weight": 1.802
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 2.48
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 2.233
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 2.005
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 1.62
+        },
+        {
+          "code": "601728",
+          "quoteCode": "601728",
+          "market": 1,
+          "name": "中国电信",
+          "weight": 1.453
+        },
+        {
+          "code": "601818",
+          "quoteCode": "601818",
+          "market": 1,
+          "name": "光大银行",
+          "weight": 1.917
+        },
+        {
+          "code": "601825",
+          "quoteCode": "601825",
+          "market": 1,
+          "name": "沪农商行",
+          "weight": 1.972
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 2.113
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 2.473
+        },
+        {
+          "code": "601898",
+          "quoteCode": "601898",
+          "market": 1,
+          "name": "中煤能源",
+          "weight": 1.191
+        },
+        {
+          "code": "601916",
+          "quoteCode": "601916",
+          "market": 1,
+          "name": "浙商银行",
+          "weight": 1.977
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 6.613
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 2.041
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 2.132
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 2.318
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/000821closeweight.xls"
+    },
+    {
+      "code": "000825",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000026",
+          "quoteCode": "000026",
+          "market": 0,
+          "name": "飞亚达",
+          "weight": 1.357
+        },
+        {
+          "code": "000423",
+          "quoteCode": "000423",
+          "market": 0,
+          "name": "东阿阿胶",
+          "weight": 1.389
+        },
+        {
+          "code": "000708",
+          "quoteCode": "000708",
+          "market": 0,
+          "name": "中信特钢",
+          "weight": 1.352
+        },
+        {
+          "code": "000830",
+          "quoteCode": "000830",
+          "market": 0,
+          "name": "鲁西化工",
+          "weight": 0.914
+        },
+        {
+          "code": "000928",
+          "quoteCode": "000928",
+          "market": 0,
+          "name": "中钢国际",
+          "weight": 1.558
+        },
+        {
+          "code": "001872",
+          "quoteCode": "001872",
+          "market": 0,
+          "name": "招商港口",
+          "weight": 1.703
+        },
+        {
+          "code": "001965",
+          "quoteCode": "001965",
+          "market": 0,
+          "name": "招商公路",
+          "weight": 1.89
+        },
+        {
+          "code": "002128",
+          "quoteCode": "002128",
+          "market": 0,
+          "name": "电投能源",
+          "weight": 1.904
+        },
+        {
+          "code": "600019",
+          "quoteCode": "600019",
+          "market": 1,
+          "name": "宝钢股份",
+          "weight": 1.433
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 2.323
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 2.231
+        },
+        {
+          "code": "600048",
+          "quoteCode": "600048",
+          "market": 1,
+          "name": "保利发展",
+          "weight": 1.089
+        },
+        {
+          "code": "600236",
+          "quoteCode": "600236",
+          "market": 1,
+          "name": "桂冠电力",
+          "weight": 1.764
+        },
+        {
+          "code": "600282",
+          "quoteCode": "600282",
+          "market": 1,
+          "name": "南钢股份",
+          "weight": 1.932
+        },
+        {
+          "code": "600428",
+          "quoteCode": "600428",
+          "market": 1,
+          "name": "中远海特",
+          "weight": 2.544
+        },
+        {
+          "code": "600508",
+          "quoteCode": "600508",
+          "market": 1,
+          "name": "上海能源",
+          "weight": 1.505
+        },
+        {
+          "code": "600582",
+          "quoteCode": "600582",
+          "market": 1,
+          "name": "天地科技",
+          "weight": 1.58
+        },
+        {
+          "code": "600710",
+          "quoteCode": "600710",
+          "market": 1,
+          "name": "苏美达",
+          "weight": 1.706
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.766
+        },
+        {
+          "code": "600795",
+          "quoteCode": "600795",
+          "market": 1,
+          "name": "国电电力",
+          "weight": 1.209
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 2.135
+        },
+        {
+          "code": "600900",
+          "quoteCode": "600900",
+          "market": 1,
+          "name": "长江电力",
+          "weight": 1.536
+        },
+        {
+          "code": "600916",
+          "quoteCode": "600916",
+          "market": 1,
+          "name": "中国黄金",
+          "weight": 1.33
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 2.871
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 1.765
+        },
+        {
+          "code": "600968",
+          "quoteCode": "600968",
+          "market": 1,
+          "name": "海油发展",
+          "weight": 1.412
+        },
+        {
+          "code": "600970",
+          "quoteCode": "600970",
+          "market": 1,
+          "name": "中材国际",
+          "weight": 1.204
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 2.031
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 3.011
+        },
+        {
+          "code": "601186",
+          "quoteCode": "601186",
+          "market": 1,
+          "name": "中国铁建",
+          "weight": 1.189
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 2.18
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 2.756
+        },
+        {
+          "code": "601336",
+          "quoteCode": "601336",
+          "market": 1,
+          "name": "新华保险",
+          "weight": 1.073
+        },
+        {
+          "code": "601390",
+          "quoteCode": "601390",
+          "market": 1,
+          "name": "中国中铁",
+          "weight": 1.008
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 2.533
+        },
+        {
+          "code": "601598",
+          "quoteCode": "601598",
+          "market": 1,
+          "name": "中国外运",
+          "weight": 2.388
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 2.166
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 1.743
+        },
+        {
+          "code": "601728",
+          "quoteCode": "601728",
+          "market": 1,
+          "name": "中国电信",
+          "weight": 1.576
+        },
+        {
+          "code": "601766",
+          "quoteCode": "601766",
+          "market": 1,
+          "name": "中国中车",
+          "weight": 1.177
+        },
+        {
+          "code": "601818",
+          "quoteCode": "601818",
+          "market": 1,
+          "name": "光大银行",
+          "weight": 2.03
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 3.797
+        },
+        {
+          "code": "601872",
+          "quoteCode": "601872",
+          "market": 1,
+          "name": "招商轮船",
+          "weight": 2.943
+        },
+        {
+          "code": "601898",
+          "quoteCode": "601898",
+          "market": 1,
+          "name": "中煤能源",
+          "weight": 1.832
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 8.049
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 2.794
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 2.766
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 2.75
+        },
+        {
+          "code": "603128",
+          "quoteCode": "603128",
+          "market": 1,
+          "name": "华贸物流",
+          "weight": 1.587
+        },
+        {
+          "code": "688009",
+          "quoteCode": "688009",
+          "market": 1,
+          "name": "中国通号",
+          "weight": 1.218
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/000825closeweight.xls"
+    },
+    {
+      "code": "000922",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000090",
+          "quoteCode": "000090",
+          "market": 0,
+          "name": "天健集团",
+          "weight": 0.388
+        },
+        {
+          "code": "000157",
+          "quoteCode": "000157",
+          "market": 0,
+          "name": "中联重科",
+          "weight": 0.54
+        },
+        {
+          "code": "000408",
+          "quoteCode": "000408",
+          "market": 0,
+          "name": "藏格矿业",
+          "weight": 1.048
+        },
+        {
+          "code": "000429",
+          "quoteCode": "000429",
+          "market": 0,
+          "name": "粤高速A",
+          "weight": 0.983
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 1.036
+        },
+        {
+          "code": "000672",
+          "quoteCode": "000672",
+          "market": 0,
+          "name": "上峰材料",
+          "weight": 1.106
+        },
+        {
+          "code": "000895",
+          "quoteCode": "000895",
+          "market": 0,
+          "name": "双汇发展",
+          "weight": 0.951
+        },
+        {
+          "code": "000933",
+          "quoteCode": "000933",
+          "market": 0,
+          "name": "神火股份",
+          "weight": 0.85
+        },
+        {
+          "code": "000983",
+          "quoteCode": "000983",
+          "market": 0,
+          "name": "山西焦煤",
+          "weight": 1.383
+        },
+        {
+          "code": "002043",
+          "quoteCode": "002043",
+          "market": 0,
+          "name": "兔宝宝",
+          "weight": 0.877
+        },
+        {
+          "code": "002154",
+          "quoteCode": "002154",
+          "market": 0,
+          "name": "报喜鸟",
+          "weight": 0.403
+        },
+        {
+          "code": "002233",
+          "quoteCode": "002233",
+          "market": 0,
+          "name": "塔牌集团",
+          "weight": 0.653
+        },
+        {
+          "code": "002267",
+          "quoteCode": "002267",
+          "market": 0,
+          "name": "陕天然气",
+          "weight": 0.436
+        },
+        {
+          "code": "002416",
+          "quoteCode": "002416",
+          "market": 0,
+          "name": "爱施德",
+          "weight": 0.504
+        },
+        {
+          "code": "002540",
+          "quoteCode": "002540",
+          "market": 0,
+          "name": "亚太科技",
+          "weight": 0.309
+        },
+        {
+          "code": "002563",
+          "quoteCode": "002563",
+          "market": 0,
+          "name": "森马服饰",
+          "weight": 0.846
+        },
+        {
+          "code": "002572",
+          "quoteCode": "002572",
+          "market": 0,
+          "name": "索菲亚",
+          "weight": 0.524
+        },
+        {
+          "code": "002601",
+          "quoteCode": "002601",
+          "market": 0,
+          "name": "龙佰集团",
+          "weight": 0.785
+        },
+        {
+          "code": "002737",
+          "quoteCode": "002737",
+          "market": 0,
+          "name": "葵花药业",
+          "weight": 0.394
+        },
+        {
+          "code": "002756",
+          "quoteCode": "002756",
+          "market": 0,
+          "name": "永兴材料",
+          "weight": 0.689
+        },
+        {
+          "code": "002867",
+          "quoteCode": "002867",
+          "market": 0,
+          "name": "周大生",
+          "weight": 0.888
+        },
+        {
+          "code": "301109",
+          "quoteCode": "301109",
+          "market": 0,
+          "name": "军信股份",
+          "weight": 0.937
+        },
+        {
+          "code": "600012",
+          "quoteCode": "600012",
+          "market": 1,
+          "name": "皖通高速",
+          "weight": 1.027
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 1.008
+        },
+        {
+          "code": "600016",
+          "quoteCode": "600016",
+          "market": 1,
+          "name": "民生银行",
+          "weight": 0.84
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 0.992
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 0.953
+        },
+        {
+          "code": "600039",
+          "quoteCode": "600039",
+          "market": 1,
+          "name": "四川路桥",
+          "weight": 1.042
+        },
+        {
+          "code": "600057",
+          "quoteCode": "600057",
+          "market": 1,
+          "name": "厦门象屿",
+          "weight": 0.589
+        },
+        {
+          "code": "600064",
+          "quoteCode": "600064",
+          "market": 1,
+          "name": "南京高科",
+          "weight": 0.795
+        },
+        {
+          "code": "600096",
+          "quoteCode": "600096",
+          "market": 1,
+          "name": "云天化",
+          "weight": 0.764
+        },
+        {
+          "code": "600123",
+          "quoteCode": "600123",
+          "market": 1,
+          "name": "兰花科创",
+          "weight": 0.492
+        },
+        {
+          "code": "600153",
+          "quoteCode": "600153",
+          "market": 1,
+          "name": "建发股份",
+          "weight": 1.085
+        },
+        {
+          "code": "600177",
+          "quoteCode": "600177",
+          "market": 1,
+          "name": "雅戈尔",
+          "weight": 1.359
+        },
+        {
+          "code": "600188",
+          "quoteCode": "600188",
+          "market": 1,
+          "name": "兖矿能源",
+          "weight": 1.892
+        },
+        {
+          "code": "600256",
+          "quoteCode": "600256",
+          "market": 1,
+          "name": "广汇能源",
+          "weight": 2.421
+        },
+        {
+          "code": "600273",
+          "quoteCode": "600273",
+          "market": 1,
+          "name": "嘉化能源",
+          "weight": 0.669
+        },
+        {
+          "code": "600282",
+          "quoteCode": "600282",
+          "market": 1,
+          "name": "南钢股份",
+          "weight": 0.825
+        },
+        {
+          "code": "600295",
+          "quoteCode": "600295",
+          "market": 1,
+          "name": "鄂尔多斯",
+          "weight": 1.721
+        },
+        {
+          "code": "600348",
+          "quoteCode": "600348",
+          "market": 1,
+          "name": "华阳股份",
+          "weight": 1.25
+        },
+        {
+          "code": "600350",
+          "quoteCode": "600350",
+          "market": 1,
+          "name": "山东高速",
+          "weight": 1.149
+        },
+        {
+          "code": "600373",
+          "quoteCode": "600373",
+          "market": 1,
+          "name": "中文传媒",
+          "weight": 0.639
+        },
+        {
+          "code": "600398",
+          "quoteCode": "600398",
+          "market": 1,
+          "name": "海澜之家",
+          "weight": 1.105
+        },
+        {
+          "code": "600461",
+          "quoteCode": "600461",
+          "market": 1,
+          "name": "洪城环境",
+          "weight": 0.789
+        },
+        {
+          "code": "600502",
+          "quoteCode": "600502",
+          "market": 1,
+          "name": "安徽建工",
+          "weight": 0.428
+        },
+        {
+          "code": "600546",
+          "quoteCode": "600546",
+          "market": 1,
+          "name": "山煤国际",
+          "weight": 1.752
+        },
+        {
+          "code": "600585",
+          "quoteCode": "600585",
+          "market": 1,
+          "name": "海螺水泥",
+          "weight": 0.595
+        },
+        {
+          "code": "600729",
+          "quoteCode": "600729",
+          "market": 1,
+          "name": "重百集团",
+          "weight": 0.518
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 0.754
+        },
+        {
+          "code": "600741",
+          "quoteCode": "600741",
+          "market": 1,
+          "name": "华域汽车",
+          "weight": 0.673
+        },
+        {
+          "code": "600755",
+          "quoteCode": "600755",
+          "market": 1,
+          "name": "厦门国贸",
+          "weight": 0.916
+        },
+        {
+          "code": "600757",
+          "quoteCode": "600757",
+          "market": 1,
+          "name": "长江传媒",
+          "weight": 0.776
+        },
+        {
+          "code": "600901",
+          "quoteCode": "600901",
+          "market": 1,
+          "name": "江苏金租",
+          "weight": 1.268
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 1.341
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 1.226
+        },
+        {
+          "code": "600971",
+          "quoteCode": "600971",
+          "market": 1,
+          "name": "恒源煤电",
+          "weight": 0.557
+        },
+        {
+          "code": "600985",
+          "quoteCode": "600985",
+          "market": 1,
+          "name": "淮北矿业",
+          "weight": 1.527
+        },
+        {
+          "code": "600997",
+          "quoteCode": "600997",
+          "market": 1,
+          "name": "开滦股份",
+          "weight": 0.437
+        },
+        {
+          "code": "601000",
+          "quoteCode": "601000",
+          "market": 1,
+          "name": "唐山港",
+          "weight": 1.178
+        },
+        {
+          "code": "601001",
+          "quoteCode": "601001",
+          "market": 1,
+          "name": "晋控煤业",
+          "weight": 1.155
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 0.867
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 1.077
+        },
+        {
+          "code": "601019",
+          "quoteCode": "601019",
+          "market": 1,
+          "name": "山东出版",
+          "weight": 0.642
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 1.198
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 1.286
+        },
+        {
+          "code": "601098",
+          "quoteCode": "601098",
+          "market": 1,
+          "name": "中南传媒",
+          "weight": 0.827
+        },
+        {
+          "code": "601101",
+          "quoteCode": "601101",
+          "market": 1,
+          "name": "昊华能源",
+          "weight": 1.516
+        },
+        {
+          "code": "601166",
+          "quoteCode": "601166",
+          "market": 1,
+          "name": "兴业银行",
+          "weight": 1.038
+        },
+        {
+          "code": "601168",
+          "quoteCode": "601168",
+          "market": 1,
+          "name": "西部矿业",
+          "weight": 1.378
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 1.088
+        },
+        {
+          "code": "601187",
+          "quoteCode": "601187",
+          "market": 1,
+          "name": "厦门银行",
+          "weight": 0.907
+        },
+        {
+          "code": "601216",
+          "quoteCode": "601216",
+          "market": 1,
+          "name": "君正集团",
+          "weight": 0.871
+        },
+        {
+          "code": "601225",
+          "quoteCode": "601225",
+          "market": 1,
+          "name": "陕西煤业",
+          "weight": 1.763
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 1.056
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 0.931
+        },
+        {
+          "code": "601318",
+          "quoteCode": "601318",
+          "market": 1,
+          "name": "中国平安",
+          "weight": 0.757
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 1.177
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 1.082
+        },
+        {
+          "code": "601598",
+          "quoteCode": "601598",
+          "market": 1,
+          "name": "中国外运",
+          "weight": 1.02
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 0.925
+        },
+        {
+          "code": "601666",
+          "quoteCode": "601666",
+          "market": 1,
+          "name": "平煤股份",
+          "weight": 1.513
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 0.744
+        },
+        {
+          "code": "601699",
+          "quoteCode": "601699",
+          "market": 1,
+          "name": "潞安环能",
+          "weight": 1.781
+        },
+        {
+          "code": "601717",
+          "quoteCode": "601717",
+          "market": 1,
+          "name": "中创智领",
+          "weight": 0.615
+        },
+        {
+          "code": "601818",
+          "quoteCode": "601818",
+          "market": 1,
+          "name": "光大银行",
+          "weight": 0.867
+        },
+        {
+          "code": "601825",
+          "quoteCode": "601825",
+          "market": 1,
+          "name": "沪农商行",
+          "weight": 0.927
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 1.23
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 1.622
+        },
+        {
+          "code": "601916",
+          "quoteCode": "601916",
+          "market": 1,
+          "name": "浙商银行",
+          "weight": 1.01
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 3.438
+        },
+        {
+          "code": "601928",
+          "quoteCode": "601928",
+          "market": 1,
+          "name": "凤凰传媒",
+          "weight": 0.723
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 1.193
+        },
+        {
+          "code": "601963",
+          "quoteCode": "601963",
+          "market": 1,
+          "name": "重庆银行",
+          "weight": 1.002
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 1.181
+        },
+        {
+          "code": "601997",
+          "quoteCode": "601997",
+          "market": 1,
+          "name": "贵阳银行",
+          "weight": 0.896
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 1.174
+        },
+        {
+          "code": "603565",
+          "quoteCode": "603565",
+          "market": 1,
+          "name": "中谷物流",
+          "weight": 2.288
+        },
+        {
+          "code": "603706",
+          "quoteCode": "603706",
+          "market": 1,
+          "name": "东方环宇",
+          "weight": 0.42
+        },
+        {
+          "code": "603967",
+          "quoteCode": "603967",
+          "market": 1,
+          "name": "中创物流",
+          "weight": 0.487
+        },
+        {
+          "code": "920599",
+          "quoteCode": "920599",
+          "market": 0,
+          "name": "同力股份",
+          "weight": 0.446
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/000922closeweight.xls"
+    },
+    {
+      "code": "930740",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000001",
+          "quoteCode": "000001",
+          "market": 0,
+          "name": "平安银行",
+          "weight": 1.675
+        },
+        {
+          "code": "000333",
+          "quoteCode": "000333",
+          "market": 0,
+          "name": "美的集团",
+          "weight": 3.326
+        },
+        {
+          "code": "000538",
+          "quoteCode": "000538",
+          "market": 0,
+          "name": "云南白药",
+          "weight": 1.893
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 4.087
+        },
+        {
+          "code": "000858",
+          "quoteCode": "000858",
+          "market": 0,
+          "name": "五 粮 液",
+          "weight": 2.141
+        },
+        {
+          "code": "000895",
+          "quoteCode": "000895",
+          "market": 0,
+          "name": "双汇发展",
+          "weight": 3.309
+        },
+        {
+          "code": "000999",
+          "quoteCode": "000999",
+          "market": 0,
+          "name": "华润三九",
+          "weight": 1.915
+        },
+        {
+          "code": "001965",
+          "quoteCode": "001965",
+          "market": 0,
+          "name": "招商公路",
+          "weight": 2.663
+        },
+        {
+          "code": "003816",
+          "quoteCode": "003816",
+          "market": 0,
+          "name": "中国广核",
+          "weight": 1.611
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 1.503
+        },
+        {
+          "code": "600016",
+          "quoteCode": "600016",
+          "market": 1,
+          "name": "民生银行",
+          "weight": 1.323
+        },
+        {
+          "code": "600018",
+          "quoteCode": "600018",
+          "market": 1,
+          "name": "上港集团",
+          "weight": 2.339
+        },
+        {
+          "code": "600019",
+          "quoteCode": "600019",
+          "market": 1,
+          "name": "宝钢股份",
+          "weight": 2.555
+        },
+        {
+          "code": "600023",
+          "quoteCode": "600023",
+          "market": 1,
+          "name": "浙能电力",
+          "weight": 2.785
+        },
+        {
+          "code": "600027",
+          "quoteCode": "600027",
+          "market": 1,
+          "name": "华电国际",
+          "weight": 2.109
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 1.638
+        },
+        {
+          "code": "600050",
+          "quoteCode": "600050",
+          "market": 1,
+          "name": "中国联通",
+          "weight": 1.771
+        },
+        {
+          "code": "600519",
+          "quoteCode": "600519",
+          "market": 1,
+          "name": "贵州茅台",
+          "weight": 1.89
+        },
+        {
+          "code": "600674",
+          "quoteCode": "600674",
+          "market": 1,
+          "name": "川投能源",
+          "weight": 1.977
+        },
+        {
+          "code": "600690",
+          "quoteCode": "600690",
+          "market": 1,
+          "name": "海尔智家",
+          "weight": 2.292
+        },
+        {
+          "code": "600795",
+          "quoteCode": "600795",
+          "market": 1,
+          "name": "国电电力",
+          "weight": 2.473
+        },
+        {
+          "code": "600886",
+          "quoteCode": "600886",
+          "market": 1,
+          "name": "国投电力",
+          "weight": 2.426
+        },
+        {
+          "code": "600900",
+          "quoteCode": "600900",
+          "market": 1,
+          "name": "长江电力",
+          "weight": 2.205
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 1.832
+        },
+        {
+          "code": "600926",
+          "quoteCode": "600926",
+          "market": 1,
+          "name": "杭州银行",
+          "weight": 1.314
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 2.767
+        },
+        {
+          "code": "600999",
+          "quoteCode": "600999",
+          "market": 1,
+          "name": "招商证券",
+          "weight": 0.646
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 2.647
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 1.665
+        },
+        {
+          "code": "601018",
+          "quoteCode": "601018",
+          "market": 1,
+          "name": "宁波港",
+          "weight": 1.849
+        },
+        {
+          "code": "601166",
+          "quoteCode": "601166",
+          "market": 1,
+          "name": "兴业银行",
+          "weight": 1.685
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 1.657
+        },
+        {
+          "code": "601186",
+          "quoteCode": "601186",
+          "market": 1,
+          "name": "中国铁建",
+          "weight": 2.156
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 1.675
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 1.8
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 1.578
+        },
+        {
+          "code": "601607",
+          "quoteCode": "601607",
+          "market": 1,
+          "name": "上海医药",
+          "weight": 1.353
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 1.482
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 2.861
+        },
+        {
+          "code": "601728",
+          "quoteCode": "601728",
+          "market": 1,
+          "name": "中国电信",
+          "weight": 2.673
+        },
+        {
+          "code": "601766",
+          "quoteCode": "601766",
+          "market": 1,
+          "name": "中国中车",
+          "weight": 2.145
+        },
+        {
+          "code": "601800",
+          "quoteCode": "601800",
+          "market": 1,
+          "name": "中国交建",
+          "weight": 1.712
+        },
+        {
+          "code": "601816",
+          "quoteCode": "601816",
+          "market": 1,
+          "name": "京沪高铁",
+          "weight": 1.402
+        },
+        {
+          "code": "601818",
+          "quoteCode": "601818",
+          "market": 1,
+          "name": "光大银行",
+          "weight": 1.395
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 1.705
+        },
+        {
+          "code": "601916",
+          "quoteCode": "601916",
+          "market": 1,
+          "name": "浙商银行",
+          "weight": 1.357
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 1.623
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 1.511
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 1.837
+        },
+        {
+          "code": "688009",
+          "quoteCode": "688009",
+          "market": 1,
+          "name": "中国通号",
+          "weight": 1.769
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/930740closeweight.xls"
+    },
+    {
+      "code": "930955",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000001",
+          "quoteCode": "000001",
+          "market": 0,
+          "name": "平安银行",
+          "weight": 0.872
+        },
+        {
+          "code": "000088",
+          "quoteCode": "000088",
+          "market": 0,
+          "name": "盐田港",
+          "weight": 1.12
+        },
+        {
+          "code": "000333",
+          "quoteCode": "000333",
+          "market": 0,
+          "name": "美的集团",
+          "weight": 1.109
+        },
+        {
+          "code": "000423",
+          "quoteCode": "000423",
+          "market": 0,
+          "name": "东阿阿胶",
+          "weight": 0.971
+        },
+        {
+          "code": "000513",
+          "quoteCode": "000513",
+          "market": 0,
+          "name": "丽珠集团",
+          "weight": 1.038
+        },
+        {
+          "code": "000538",
+          "quoteCode": "000538",
+          "market": 0,
+          "name": "云南白药",
+          "weight": 1.67
+        },
+        {
+          "code": "000589",
+          "quoteCode": "000589",
+          "market": 0,
+          "name": "贵州轮胎",
+          "weight": 0.687
+        },
+        {
+          "code": "000625",
+          "quoteCode": "000625",
+          "market": 0,
+          "name": "长安汽车",
+          "weight": 0.766
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 1.71
+        },
+        {
+          "code": "000858",
+          "quoteCode": "000858",
+          "market": 0,
+          "name": "五 粮 液",
+          "weight": 1.516
+        },
+        {
+          "code": "000895",
+          "quoteCode": "000895",
+          "market": 0,
+          "name": "双汇发展",
+          "weight": 1.592
+        },
+        {
+          "code": "000915",
+          "quoteCode": "000915",
+          "market": 0,
+          "name": "华特达因",
+          "weight": 1.673
+        },
+        {
+          "code": "000999",
+          "quoteCode": "000999",
+          "market": 0,
+          "name": "华润三九",
+          "weight": 0.97
+        },
+        {
+          "code": "001227",
+          "quoteCode": "001227",
+          "market": 0,
+          "name": "兰州银行",
+          "weight": 0.807
+        },
+        {
+          "code": "001965",
+          "quoteCode": "001965",
+          "market": 0,
+          "name": "招商公路",
+          "weight": 1.044
+        },
+        {
+          "code": "002003",
+          "quoteCode": "002003",
+          "market": 0,
+          "name": "伟星股份",
+          "weight": 1.001
+        },
+        {
+          "code": "002007",
+          "quoteCode": "002007",
+          "market": 0,
+          "name": "华兰生物",
+          "weight": 0.796
+        },
+        {
+          "code": "002032",
+          "quoteCode": "002032",
+          "market": 0,
+          "name": "苏泊尔",
+          "weight": 1.617
+        },
+        {
+          "code": "002267",
+          "quoteCode": "002267",
+          "market": 0,
+          "name": "陕天然气",
+          "weight": 0.81
+        },
+        {
+          "code": "002332",
+          "quoteCode": "002332",
+          "market": 0,
+          "name": "仙琚制药",
+          "weight": 0.819
+        },
+        {
+          "code": "002508",
+          "quoteCode": "002508",
+          "market": 0,
+          "name": "老板电器",
+          "weight": 1.25
+        },
+        {
+          "code": "002746",
+          "quoteCode": "002746",
+          "market": 0,
+          "name": "仙坛股份",
+          "weight": 0.727
+        },
+        {
+          "code": "002807",
+          "quoteCode": "002807",
+          "market": 0,
+          "name": "江阴银行",
+          "weight": 0.517
+        },
+        {
+          "code": "002839",
+          "quoteCode": "002839",
+          "market": 0,
+          "name": "张家港行",
+          "weight": 0.583
+        },
+        {
+          "code": "002958",
+          "quoteCode": "002958",
+          "market": 0,
+          "name": "青农商行",
+          "weight": 0.506
+        },
+        {
+          "code": "002966",
+          "quoteCode": "002966",
+          "market": 0,
+          "name": "苏州银行",
+          "weight": 0.574
+        },
+        {
+          "code": "600000",
+          "quoteCode": "600000",
+          "market": 1,
+          "name": "浦发银行",
+          "weight": 0.436
+        },
+        {
+          "code": "600008",
+          "quoteCode": "600008",
+          "market": 1,
+          "name": "首创环保",
+          "weight": 1.243
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 0.817
+        },
+        {
+          "code": "600016",
+          "quoteCode": "600016",
+          "market": 1,
+          "name": "民生银行",
+          "weight": 0.796
+        },
+        {
+          "code": "600018",
+          "quoteCode": "600018",
+          "market": 1,
+          "name": "上港集团",
+          "weight": 1.595
+        },
+        {
+          "code": "600019",
+          "quoteCode": "600019",
+          "market": 1,
+          "name": "宝钢股份",
+          "weight": 1.059
+        },
+        {
+          "code": "600027",
+          "quoteCode": "600027",
+          "market": 1,
+          "name": "华电国际",
+          "weight": 0.835
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 0.787
+        },
+        {
+          "code": "600064",
+          "quoteCode": "600064",
+          "market": 1,
+          "name": "南京高科",
+          "weight": 0.825
+        },
+        {
+          "code": "600132",
+          "quoteCode": "600132",
+          "market": 1,
+          "name": "重庆啤酒",
+          "weight": 1.228
+        },
+        {
+          "code": "600177",
+          "quoteCode": "600177",
+          "market": 1,
+          "name": "雅戈尔",
+          "weight": 1.85
+        },
+        {
+          "code": "600285",
+          "quoteCode": "600285",
+          "market": 1,
+          "name": "羚锐制药",
+          "weight": 1.06
+        },
+        {
+          "code": "600332",
+          "quoteCode": "600332",
+          "market": 1,
+          "name": "白云山",
+          "weight": 1.06
+        },
+        {
+          "code": "600377",
+          "quoteCode": "600377",
+          "market": 1,
+          "name": "宁沪高速",
+          "weight": 1.242
+        },
+        {
+          "code": "600398",
+          "quoteCode": "600398",
+          "market": 1,
+          "name": "海澜之家",
+          "weight": 1.637
+        },
+        {
+          "code": "600461",
+          "quoteCode": "600461",
+          "market": 1,
+          "name": "洪城环境",
+          "weight": 1.249
+        },
+        {
+          "code": "600519",
+          "quoteCode": "600519",
+          "market": 1,
+          "name": "贵州茅台",
+          "weight": 0.92
+        },
+        {
+          "code": "600572",
+          "quoteCode": "600572",
+          "market": 1,
+          "name": "康恩贝",
+          "weight": 0.85
+        },
+        {
+          "code": "600582",
+          "quoteCode": "600582",
+          "market": 1,
+          "name": "天地科技",
+          "weight": 1.623
+        },
+        {
+          "code": "600585",
+          "quoteCode": "600585",
+          "market": 1,
+          "name": "海螺水泥",
+          "weight": 0.982
+        },
+        {
+          "code": "600600",
+          "quoteCode": "600600",
+          "market": 1,
+          "name": "青岛啤酒",
+          "weight": 1.072
+        },
+        {
+          "code": "600612",
+          "quoteCode": "600612",
+          "market": 1,
+          "name": "老凤祥",
+          "weight": 0.959
+        },
+        {
+          "code": "600642",
+          "quoteCode": "600642",
+          "market": 1,
+          "name": "申能股份",
+          "weight": 1.189
+        },
+        {
+          "code": "600690",
+          "quoteCode": "600690",
+          "market": 1,
+          "name": "海尔智家",
+          "weight": 0.819
+        },
+        {
+          "code": "600704",
+          "quoteCode": "600704",
+          "market": 1,
+          "name": "物产中大",
+          "weight": 0.872
+        },
+        {
+          "code": "600741",
+          "quoteCode": "600741",
+          "market": 1,
+          "name": "华域汽车",
+          "weight": 1.061
+        },
+        {
+          "code": "600757",
+          "quoteCode": "600757",
+          "market": 1,
+          "name": "长江传媒",
+          "weight": 1.399
+        },
+        {
+          "code": "600795",
+          "quoteCode": "600795",
+          "market": 1,
+          "name": "国电电力",
+          "weight": 0.768
+        },
+        {
+          "code": "600820",
+          "quoteCode": "600820",
+          "market": 1,
+          "name": "隧道股份",
+          "weight": 1.202
+        },
+        {
+          "code": "600887",
+          "quoteCode": "600887",
+          "market": 1,
+          "name": "伊利股份",
+          "weight": 1.461
+        },
+        {
+          "code": "600901",
+          "quoteCode": "600901",
+          "market": 1,
+          "name": "江苏金租",
+          "weight": 0.943
+        },
+        {
+          "code": "600908",
+          "quoteCode": "600908",
+          "market": 1,
+          "name": "无锡银行",
+          "weight": 0.553
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 0.621
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 1.613
+        },
+        {
+          "code": "600998",
+          "quoteCode": "600998",
+          "market": 1,
+          "name": "九州通",
+          "weight": 0.964
+        },
+        {
+          "code": "601000",
+          "quoteCode": "601000",
+          "market": 1,
+          "name": "唐山港",
+          "weight": 1.093
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 1.963
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 0.519
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 0.486
+        },
+        {
+          "code": "601098",
+          "quoteCode": "601098",
+          "market": 1,
+          "name": "中南传媒",
+          "weight": 1.391
+        },
+        {
+          "code": "601166",
+          "quoteCode": "601166",
+          "market": 1,
+          "name": "兴业银行",
+          "weight": 0.84
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 0.974
+        },
+        {
+          "code": "601186",
+          "quoteCode": "601186",
+          "market": 1,
+          "name": "中国铁建",
+          "weight": 2.145
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 0.668
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 0.391
+        },
+        {
+          "code": "601298",
+          "quoteCode": "601298",
+          "market": 1,
+          "name": "青岛港",
+          "weight": 0.978
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 0.662
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 0.57
+        },
+        {
+          "code": "601528",
+          "quoteCode": "601528",
+          "market": 1,
+          "name": "瑞丰银行",
+          "weight": 0.572
+        },
+        {
+          "code": "601568",
+          "quoteCode": "601568",
+          "market": 1,
+          "name": "北元化工",
+          "weight": 0.886
+        },
+        {
+          "code": "601577",
+          "quoteCode": "601577",
+          "market": 1,
+          "name": "长沙银行",
+          "weight": 0.554
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 0.568
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 1.994
+        },
+        {
+          "code": "601728",
+          "quoteCode": "601728",
+          "market": 1,
+          "name": "中国电信",
+          "weight": 0.971
+        },
+        {
+          "code": "601766",
+          "quoteCode": "601766",
+          "market": 1,
+          "name": "中国中车",
+          "weight": 0.922
+        },
+        {
+          "code": "601800",
+          "quoteCode": "601800",
+          "market": 1,
+          "name": "中国交建",
+          "weight": 1.171
+        },
+        {
+          "code": "601818",
+          "quoteCode": "601818",
+          "market": 1,
+          "name": "光大银行",
+          "weight": 0.886
+        },
+        {
+          "code": "601825",
+          "quoteCode": "601825",
+          "market": 1,
+          "name": "沪农商行",
+          "weight": 0.577
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 0.619
+        },
+        {
+          "code": "601860",
+          "quoteCode": "601860",
+          "market": 1,
+          "name": "紫金银行",
+          "weight": 0.522
+        },
+        {
+          "code": "601916",
+          "quoteCode": "601916",
+          "market": 1,
+          "name": "浙商银行",
+          "weight": 0.715
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 1.698
+        },
+        {
+          "code": "601921",
+          "quoteCode": "601921",
+          "market": 1,
+          "name": "浙版传媒",
+          "weight": 1.055
+        },
+        {
+          "code": "601928",
+          "quoteCode": "601928",
+          "market": 1,
+          "name": "凤凰传媒",
+          "weight": 1.07
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 0.496
+        },
+        {
+          "code": "601997",
+          "quoteCode": "601997",
+          "market": 1,
+          "name": "贵阳银行",
+          "weight": 0.745
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 0.558
+        },
+        {
+          "code": "603128",
+          "quoteCode": "603128",
+          "market": 1,
+          "name": "华贸物流",
+          "weight": 1.268
+        },
+        {
+          "code": "603195",
+          "quoteCode": "603195",
+          "market": 1,
+          "name": "公牛集团",
+          "weight": 0.91
+        },
+        {
+          "code": "603323",
+          "quoteCode": "603323",
+          "market": 1,
+          "name": "苏农银行",
+          "weight": 0.526
+        },
+        {
+          "code": "603368",
+          "quoteCode": "603368",
+          "market": 1,
+          "name": "柳药集团",
+          "weight": 1.065
+        },
+        {
+          "code": "603658",
+          "quoteCode": "603658",
+          "market": 1,
+          "name": "安图生物",
+          "weight": 0.972
+        },
+        {
+          "code": "603883",
+          "quoteCode": "603883",
+          "market": 1,
+          "name": "老百姓",
+          "weight": 0.771
+        },
+        {
+          "code": "603899",
+          "quoteCode": "603899",
+          "market": 1,
+          "name": "晨光股份",
+          "weight": 0.891
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/930955closeweight.xls"
+    },
+    {
+      "code": "H11140",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "0008.HK",
+          "quoteCode": "00008",
+          "market": 116,
+          "name": "电讯盈科",
+          "weight": 0.674
+        },
+        {
+          "code": "0270.HK",
+          "quoteCode": "00270",
+          "market": 116,
+          "name": "粤海投资",
+          "weight": 0.914
+        },
+        {
+          "code": "0316.HK",
+          "quoteCode": "00316",
+          "market": 116,
+          "name": "东方海外国际",
+          "weight": 0.728
+        },
+        {
+          "code": "0386.HK",
+          "quoteCode": "00386",
+          "market": 116,
+          "name": "中国石油化工股份",
+          "weight": 4.018
+        },
+        {
+          "code": "0551.HK",
+          "quoteCode": "00551",
+          "market": 116,
+          "name": "裕元集团",
+          "weight": 0.382
+        },
+        {
+          "code": "0728.HK",
+          "quoteCode": "00728",
+          "market": 116,
+          "name": "中国电信",
+          "weight": 2.171
+        },
+        {
+          "code": "0762.HK",
+          "quoteCode": "00762",
+          "market": 116,
+          "name": "中国联通",
+          "weight": 1.107
+        },
+        {
+          "code": "0857.HK",
+          "quoteCode": "00857",
+          "market": 116,
+          "name": "中国石油股份",
+          "weight": 7.927
+        },
+        {
+          "code": "0883.HK",
+          "quoteCode": "00883",
+          "market": 116,
+          "name": "中国海洋石油",
+          "weight": 10.411
+        },
+        {
+          "code": "0939.HK",
+          "quoteCode": "00939",
+          "market": 116,
+          "name": "建设银行",
+          "weight": 12.183
+        },
+        {
+          "code": "0941.HK",
+          "quoteCode": "00941",
+          "market": 116,
+          "name": "中国移动",
+          "weight": 8.447
+        },
+        {
+          "code": "0998.HK",
+          "quoteCode": "00998",
+          "market": 116,
+          "name": "中信银行",
+          "weight": 2.696
+        },
+        {
+          "code": "1071.HK",
+          "quoteCode": "01071",
+          "market": 116,
+          "name": "华电国际电力股份",
+          "weight": 0.253
+        },
+        {
+          "code": "1088.HK",
+          "quoteCode": "01088",
+          "market": 116,
+          "name": "中国神华",
+          "weight": 4.992
+        },
+        {
+          "code": "1157.HK",
+          "quoteCode": "01157",
+          "market": 116,
+          "name": "中联重科",
+          "weight": 0.269
+        },
+        {
+          "code": "1171.HK",
+          "quoteCode": "01171",
+          "market": 116,
+          "name": "兖矿能源",
+          "weight": 1.232
+        },
+        {
+          "code": "1288.HK",
+          "quoteCode": "01288",
+          "market": 116,
+          "name": "农业银行",
+          "weight": 7.408
+        },
+        {
+          "code": "1308.HK",
+          "quoteCode": "01308",
+          "market": 116,
+          "name": "海丰国际",
+          "weight": 2.725
+        },
+        {
+          "code": "1310.HK",
+          "quoteCode": "01310",
+          "market": 116,
+          "name": "香港宽频",
+          "weight": 0.109
+        },
+        {
+          "code": "1336.HK",
+          "quoteCode": "01336",
+          "market": 116,
+          "name": "新华保险",
+          "weight": 1.395
+        },
+        {
+          "code": "1378.HK",
+          "quoteCode": "01378",
+          "market": 116,
+          "name": "中国宏桥",
+          "weight": 2.758
+        },
+        {
+          "code": "1398.HK",
+          "quoteCode": "01398",
+          "market": 116,
+          "name": "工商银行",
+          "weight": 11.753
+        },
+        {
+          "code": "1898.HK",
+          "quoteCode": "01898",
+          "market": 116,
+          "name": "中煤能源",
+          "weight": 0.695
+        },
+        {
+          "code": "1919.HK",
+          "quoteCode": "01919",
+          "market": 116,
+          "name": "中远海控",
+          "weight": 1.847
+        },
+        {
+          "code": "1988.HK",
+          "quoteCode": "01988",
+          "market": 116,
+          "name": "民生银行",
+          "weight": 0.919
+        },
+        {
+          "code": "3323.HK",
+          "quoteCode": "03323",
+          "market": 116,
+          "name": "中国建材",
+          "weight": 0.367
+        },
+        {
+          "code": "3360.HK",
+          "quoteCode": "03360",
+          "market": 116,
+          "name": "远东宏信",
+          "weight": 0.574
+        },
+        {
+          "code": "3618.HK",
+          "quoteCode": "03618",
+          "market": 116,
+          "name": "重庆农村商业银行",
+          "weight": 0.591
+        },
+        {
+          "code": "3988.HK",
+          "quoteCode": "03988",
+          "market": 116,
+          "name": "中国银行",
+          "weight": 10.094
+        },
+        {
+          "code": "6818.HK",
+          "quoteCode": "06818",
+          "market": 116,
+          "name": "中国光大银行",
+          "weight": 0.361
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/H11140closeweight.xls"
+    },
+    {
+      "code": "H30269",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000001",
+          "quoteCode": "000001",
+          "market": 0,
+          "name": "平安银行",
+          "weight": 2.648
+        },
+        {
+          "code": "000333",
+          "quoteCode": "000333",
+          "market": 0,
+          "name": "美的集团",
+          "weight": 1.849
+        },
+        {
+          "code": "000429",
+          "quoteCode": "000429",
+          "market": 0,
+          "name": "粤高速A",
+          "weight": 1.899
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 2.19
+        },
+        {
+          "code": "000708",
+          "quoteCode": "000708",
+          "market": 0,
+          "name": "中信特钢",
+          "weight": 1.397
+        },
+        {
+          "code": "002233",
+          "quoteCode": "002233",
+          "market": 0,
+          "name": "塔牌集团",
+          "weight": 1.774
+        },
+        {
+          "code": "002469",
+          "quoteCode": "002469",
+          "market": 0,
+          "name": "三维化学",
+          "weight": 1.404
+        },
+        {
+          "code": "002807",
+          "quoteCode": "002807",
+          "market": 0,
+          "name": "江阴银行",
+          "weight": 1.769
+        },
+        {
+          "code": "002839",
+          "quoteCode": "002839",
+          "market": 0,
+          "name": "张家港行",
+          "weight": 2.047
+        },
+        {
+          "code": "002966",
+          "quoteCode": "002966",
+          "market": 0,
+          "name": "苏州银行",
+          "weight": 2.266
+        },
+        {
+          "code": "600007",
+          "quoteCode": "600007",
+          "market": 1,
+          "name": "中国国贸",
+          "weight": 2.243
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 1.897
+        },
+        {
+          "code": "600016",
+          "quoteCode": "600016",
+          "market": 1,
+          "name": "民生银行",
+          "weight": 2.13
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 1.975
+        },
+        {
+          "code": "600350",
+          "quoteCode": "600350",
+          "market": 1,
+          "name": "山东高速",
+          "weight": 2.088
+        },
+        {
+          "code": "600461",
+          "quoteCode": "600461",
+          "market": 1,
+          "name": "洪城环境",
+          "weight": 1.51
+        },
+        {
+          "code": "600502",
+          "quoteCode": "600502",
+          "market": 1,
+          "name": "安徽建工",
+          "weight": 1.786
+        },
+        {
+          "code": "600566",
+          "quoteCode": "600566",
+          "market": 1,
+          "name": "济川药业",
+          "weight": 2.108
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.553
+        },
+        {
+          "code": "600750",
+          "quoteCode": "600750",
+          "market": 1,
+          "name": "华润江中",
+          "weight": 2.349
+        },
+        {
+          "code": "600757",
+          "quoteCode": "600757",
+          "market": 1,
+          "name": "长江传媒",
+          "weight": 1.621
+        },
+        {
+          "code": "600803",
+          "quoteCode": "600803",
+          "market": 1,
+          "name": "新奥股份",
+          "weight": 1.952
+        },
+        {
+          "code": "600820",
+          "quoteCode": "600820",
+          "market": 1,
+          "name": "隧道股份",
+          "weight": 1.714
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 1.894
+        },
+        {
+          "code": "600873",
+          "quoteCode": "600873",
+          "market": 1,
+          "name": "梅花生物",
+          "weight": 1.285
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 2.521
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 2.196
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 1.569
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 2.892
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 2.188
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 2.053
+        },
+        {
+          "code": "601187",
+          "quoteCode": "601187",
+          "market": 1,
+          "name": "厦门银行",
+          "weight": 1.866
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 2.602
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 1.657
+        },
+        {
+          "code": "601318",
+          "quoteCode": "601318",
+          "market": 1,
+          "name": "中国平安",
+          "weight": 1.546
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 2.115
+        },
+        {
+          "code": "601369",
+          "quoteCode": "601369",
+          "market": 1,
+          "name": "陕鼓动力",
+          "weight": 1.819
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 1.976
+        },
+        {
+          "code": "601577",
+          "quoteCode": "601577",
+          "market": 1,
+          "name": "长沙银行",
+          "weight": 2.208
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 1.81
+        },
+        {
+          "code": "601665",
+          "quoteCode": "601665",
+          "market": 1,
+          "name": "齐鲁银行",
+          "weight": 1.92
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 1.566
+        },
+        {
+          "code": "601825",
+          "quoteCode": "601825",
+          "market": 1,
+          "name": "沪农商行",
+          "weight": 2.438
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 2.507
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 3.117
+        },
+        {
+          "code": "601928",
+          "quoteCode": "601928",
+          "market": 1,
+          "name": "凤凰传媒",
+          "weight": 1.573
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 2.087
+        },
+        {
+          "code": "601963",
+          "quoteCode": "601963",
+          "market": 1,
+          "name": "重庆银行",
+          "weight": 1.989
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 2.138
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 2.3
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/H30269closeweight.xls"
+    },
+    {
+      "code": "931132",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000026",
+          "quoteCode": "000026",
+          "market": 0,
+          "name": "飞亚达",
+          "weight": 1.753
+        },
+        {
+          "code": "000423",
+          "quoteCode": "000423",
+          "market": 0,
+          "name": "东阿阿胶",
+          "weight": 2.312
+        },
+        {
+          "code": "000550",
+          "quoteCode": "000550",
+          "market": 0,
+          "name": "江铃汽车",
+          "weight": 1.86
+        },
+        {
+          "code": "000807",
+          "quoteCode": "000807",
+          "market": 0,
+          "name": "云铝股份",
+          "weight": 1.343
+        },
+        {
+          "code": "000878",
+          "quoteCode": "000878",
+          "market": 0,
+          "name": "云南铜业",
+          "weight": 1.071
+        },
+        {
+          "code": "000928",
+          "quoteCode": "000928",
+          "market": 0,
+          "name": "中钢国际",
+          "weight": 1.628
+        },
+        {
+          "code": "001872",
+          "quoteCode": "001872",
+          "market": 0,
+          "name": "招商港口",
+          "weight": 2.379
+        },
+        {
+          "code": "001965",
+          "quoteCode": "001965",
+          "market": 0,
+          "name": "招商公路",
+          "weight": 1.797
+        },
+        {
+          "code": "002128",
+          "quoteCode": "002128",
+          "market": 0,
+          "name": "电投能源",
+          "weight": 2.247
+        },
+        {
+          "code": "600019",
+          "quoteCode": "600019",
+          "market": 1,
+          "name": "宝钢股份",
+          "weight": 1.643
+        },
+        {
+          "code": "600021",
+          "quoteCode": "600021",
+          "market": 1,
+          "name": "上海电力",
+          "weight": 0.959
+        },
+        {
+          "code": "600026",
+          "quoteCode": "600026",
+          "market": 1,
+          "name": "中远海能",
+          "weight": 3.789
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 1.911
+        },
+        {
+          "code": "600050",
+          "quoteCode": "600050",
+          "market": 1,
+          "name": "中国联通",
+          "weight": 1.169
+        },
+        {
+          "code": "600236",
+          "quoteCode": "600236",
+          "market": 1,
+          "name": "桂冠电力",
+          "weight": 2.306
+        },
+        {
+          "code": "600428",
+          "quoteCode": "600428",
+          "market": 1,
+          "name": "中远海特",
+          "weight": 4.138
+        },
+        {
+          "code": "600480",
+          "quoteCode": "600480",
+          "market": 1,
+          "name": "凌云股份",
+          "weight": 0.928
+        },
+        {
+          "code": "600489",
+          "quoteCode": "600489",
+          "market": 1,
+          "name": "中金黄金",
+          "weight": 1.525
+        },
+        {
+          "code": "600497",
+          "quoteCode": "600497",
+          "market": 1,
+          "name": "驰宏锌锗",
+          "weight": 1.523
+        },
+        {
+          "code": "600582",
+          "quoteCode": "600582",
+          "market": 1,
+          "name": "天地科技",
+          "weight": 2.196
+        },
+        {
+          "code": "600583",
+          "quoteCode": "600583",
+          "market": 1,
+          "name": "海油工程",
+          "weight": 2.239
+        },
+        {
+          "code": "600710",
+          "quoteCode": "600710",
+          "market": 1,
+          "name": "苏美达",
+          "weight": 1.85
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.309
+        },
+        {
+          "code": "600795",
+          "quoteCode": "600795",
+          "market": 1,
+          "name": "国电电力",
+          "weight": 1.388
+        },
+        {
+          "code": "600845",
+          "quoteCode": "600845",
+          "market": 1,
+          "name": "宝信软件",
+          "weight": 0.953
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 2.702
+        },
+        {
+          "code": "600875",
+          "quoteCode": "600875",
+          "market": 1,
+          "name": "东方电气",
+          "weight": 2.024
+        },
+        {
+          "code": "600886",
+          "quoteCode": "600886",
+          "market": 1,
+          "name": "国投电力",
+          "weight": 1.827
+        },
+        {
+          "code": "600900",
+          "quoteCode": "600900",
+          "market": 1,
+          "name": "长江电力",
+          "weight": 1.69
+        },
+        {
+          "code": "600916",
+          "quoteCode": "600916",
+          "market": 1,
+          "name": "中国黄金",
+          "weight": 0.818
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 4.12
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 2.935
+        },
+        {
+          "code": "600968",
+          "quoteCode": "600968",
+          "market": 1,
+          "name": "海油发展",
+          "weight": 1.987
+        },
+        {
+          "code": "600970",
+          "quoteCode": "600970",
+          "market": 1,
+          "name": "中材国际",
+          "weight": 1.77
+        },
+        {
+          "code": "600999",
+          "quoteCode": "600999",
+          "market": 1,
+          "name": "招商证券",
+          "weight": 1.432
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 2.612
+        },
+        {
+          "code": "601186",
+          "quoteCode": "601186",
+          "market": 1,
+          "name": "中国铁建",
+          "weight": 1.377
+        },
+        {
+          "code": "601598",
+          "quoteCode": "601598",
+          "market": 1,
+          "name": "中国外运",
+          "weight": 3.44
+        },
+        {
+          "code": "601600",
+          "quoteCode": "601600",
+          "market": 1,
+          "name": "中国铝业",
+          "weight": 1.239
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 2.022
+        },
+        {
+          "code": "601728",
+          "quoteCode": "601728",
+          "market": 1,
+          "name": "中国电信",
+          "weight": 1.848
+        },
+        {
+          "code": "601766",
+          "quoteCode": "601766",
+          "market": 1,
+          "name": "中国中车",
+          "weight": 1.465
+        },
+        {
+          "code": "601800",
+          "quoteCode": "601800",
+          "market": 1,
+          "name": "中国交建",
+          "weight": 1.203
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 4.144
+        },
+        {
+          "code": "601872",
+          "quoteCode": "601872",
+          "market": 1,
+          "name": "招商轮船",
+          "weight": 4.071
+        },
+        {
+          "code": "601898",
+          "quoteCode": "601898",
+          "market": 1,
+          "name": "中煤能源",
+          "weight": 2.342
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 3.735
+        },
+        {
+          "code": "603128",
+          "quoteCode": "603128",
+          "market": 1,
+          "name": "华贸物流",
+          "weight": 1.392
+        },
+        {
+          "code": "688009",
+          "quoteCode": "688009",
+          "market": 1,
+          "name": "中国通号",
+          "weight": 1.591
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/931132closeweight.xls"
+    },
+    {
+      "code": "931233",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "0038.HK",
+          "quoteCode": "00038",
+          "market": 116,
+          "name": "第一拖拉机股份",
+          "weight": 1.944
+        },
+        {
+          "code": "0135.HK",
+          "quoteCode": "00135",
+          "market": 116,
+          "name": "昆仑能源",
+          "weight": 1.79
+        },
+        {
+          "code": "0144.HK",
+          "quoteCode": "00144",
+          "market": 116,
+          "name": "招商局港口",
+          "weight": 1.956
+        },
+        {
+          "code": "0257.HK",
+          "quoteCode": "00257",
+          "market": 116,
+          "name": "光大环境",
+          "weight": 1.815
+        },
+        {
+          "code": "0267.HK",
+          "quoteCode": "00267",
+          "market": 116,
+          "name": "中信股份",
+          "weight": 1.901
+        },
+        {
+          "code": "0316.HK",
+          "quoteCode": "00316",
+          "market": 116,
+          "name": "东方海外国际",
+          "weight": 2.613
+        },
+        {
+          "code": "0386.HK",
+          "quoteCode": "00386",
+          "market": 116,
+          "name": "中国石油化工股份",
+          "weight": 2.264
+        },
+        {
+          "code": "0390.HK",
+          "quoteCode": "00390",
+          "market": 116,
+          "name": "中国中铁",
+          "weight": 1.213
+        },
+        {
+          "code": "0506.HK",
+          "quoteCode": "00506",
+          "market": 116,
+          "name": "中国食品",
+          "weight": 1.422
+        },
+        {
+          "code": "0552.HK",
+          "quoteCode": "00552",
+          "market": 116,
+          "name": "中国通信服务",
+          "weight": 1.346
+        },
+        {
+          "code": "0598.HK",
+          "quoteCode": "00598",
+          "market": 116,
+          "name": "中国外运",
+          "weight": 2.461
+        },
+        {
+          "code": "0728.HK",
+          "quoteCode": "00728",
+          "market": 116,
+          "name": "中国电信",
+          "weight": 1.436
+        },
+        {
+          "code": "0762.HK",
+          "quoteCode": "00762",
+          "market": 116,
+          "name": "中国联通",
+          "weight": 1.134
+        },
+        {
+          "code": "0788.HK",
+          "quoteCode": "00788",
+          "market": 116,
+          "name": "中国铁塔",
+          "weight": 1.088
+        },
+        {
+          "code": "0836.HK",
+          "quoteCode": "00836",
+          "market": 116,
+          "name": "华润电力",
+          "weight": 1.789
+        },
+        {
+          "code": "0857.HK",
+          "quoteCode": "00857",
+          "market": 116,
+          "name": "中国石油股份",
+          "weight": 3.017
+        },
+        {
+          "code": "0883.HK",
+          "quoteCode": "00883",
+          "market": 116,
+          "name": "中国海洋石油",
+          "weight": 2.931
+        },
+        {
+          "code": "0934.HK",
+          "quoteCode": "00934",
+          "market": 116,
+          "name": "中石化冠德",
+          "weight": 1.934
+        },
+        {
+          "code": "0939.HK",
+          "quoteCode": "00939",
+          "market": 116,
+          "name": "建设银行",
+          "weight": 2.996
+        },
+        {
+          "code": "0941.HK",
+          "quoteCode": "00941",
+          "market": 116,
+          "name": "中国移动",
+          "weight": 1.897
+        },
+        {
+          "code": "0998.HK",
+          "quoteCode": "00998",
+          "market": 116,
+          "name": "中信银行",
+          "weight": 2.369
+        },
+        {
+          "code": "1088.HK",
+          "quoteCode": "01088",
+          "market": 116,
+          "name": "中国神华",
+          "weight": 2.9
+        },
+        {
+          "code": "1109.HK",
+          "quoteCode": "01109",
+          "market": 116,
+          "name": "华润置地",
+          "weight": 1.585
+        },
+        {
+          "code": "1138.HK",
+          "quoteCode": "01138",
+          "market": 116,
+          "name": "中远海能",
+          "weight": 2.842
+        },
+        {
+          "code": "1186.HK",
+          "quoteCode": "01186",
+          "market": 116,
+          "name": "中国铁建",
+          "weight": 1.501
+        },
+        {
+          "code": "1199.HK",
+          "quoteCode": "01199",
+          "market": 116,
+          "name": "中远海运港口",
+          "weight": 1.748
+        },
+        {
+          "code": "1288.HK",
+          "quoteCode": "01288",
+          "market": 116,
+          "name": "农业银行",
+          "weight": 2.535
+        },
+        {
+          "code": "1336.HK",
+          "quoteCode": "01336",
+          "market": 116,
+          "name": "新华保险",
+          "weight": 1.338
+        },
+        {
+          "code": "1339.HK",
+          "quoteCode": "01339",
+          "market": 116,
+          "name": "中国人民保险集团",
+          "weight": 1.113
+        },
+        {
+          "code": "1398.HK",
+          "quoteCode": "01398",
+          "market": 116,
+          "name": "工商银行",
+          "weight": 2.734
+        },
+        {
+          "code": "1658.HK",
+          "quoteCode": "01658",
+          "market": 116,
+          "name": "邮储银行",
+          "weight": 1.477
+        },
+        {
+          "code": "1766.HK",
+          "quoteCode": "01766",
+          "market": 116,
+          "name": "中国中车",
+          "weight": 1.392
+        },
+        {
+          "code": "1800.HK",
+          "quoteCode": "01800",
+          "market": 116,
+          "name": "中国交通建设",
+          "weight": 1.331
+        },
+        {
+          "code": "1811.HK",
+          "quoteCode": "01811",
+          "market": 116,
+          "name": "中广核新能源",
+          "weight": 1.148
+        },
+        {
+          "code": "1883.HK",
+          "quoteCode": "01883",
+          "market": 116,
+          "name": "中信国际电讯",
+          "weight": 2.242
+        },
+        {
+          "code": "1898.HK",
+          "quoteCode": "01898",
+          "market": 116,
+          "name": "中煤能源",
+          "weight": 2.287
+        },
+        {
+          "code": "1919.HK",
+          "quoteCode": "01919",
+          "market": 116,
+          "name": "中远海控",
+          "weight": 5.281
+        },
+        {
+          "code": "2328.HK",
+          "quoteCode": "02328",
+          "market": 116,
+          "name": "中国财险",
+          "weight": 1.671
+        },
+        {
+          "code": "2386.HK",
+          "quoteCode": "02386",
+          "market": 116,
+          "name": "中石化炼化工程",
+          "weight": 2.046
+        },
+        {
+          "code": "2388.HK",
+          "quoteCode": "02388",
+          "market": 116,
+          "name": "中银香港",
+          "weight": 2.694
+        },
+        {
+          "code": "2666.HK",
+          "quoteCode": "02666",
+          "market": 116,
+          "name": "环球医疗",
+          "weight": 1.48
+        },
+        {
+          "code": "2866.HK",
+          "quoteCode": "02866",
+          "market": 116,
+          "name": "中远海发",
+          "weight": 1.162
+        },
+        {
+          "code": "3311.HK",
+          "quoteCode": "03311",
+          "market": 116,
+          "name": "中国建筑国际",
+          "weight": 1.585
+        },
+        {
+          "code": "3323.HK",
+          "quoteCode": "03323",
+          "market": 116,
+          "name": "中国建材",
+          "weight": 0.862
+        },
+        {
+          "code": "3328.HK",
+          "quoteCode": "03328",
+          "market": 116,
+          "name": "交通银行",
+          "weight": 2.549
+        },
+        {
+          "code": "3877.HK",
+          "quoteCode": "03877",
+          "market": 116,
+          "name": "中国船舶租赁",
+          "weight": 4.053
+        },
+        {
+          "code": "3968.HK",
+          "quoteCode": "03968",
+          "market": 116,
+          "name": "招商银行",
+          "weight": 1.699
+        },
+        {
+          "code": "3969.HK",
+          "quoteCode": "03969",
+          "market": 116,
+          "name": "中国通号",
+          "weight": 1.468
+        },
+        {
+          "code": "3988.HK",
+          "quoteCode": "03988",
+          "market": 116,
+          "name": "中国银行",
+          "weight": 2.373
+        },
+        {
+          "code": "6818.HK",
+          "quoteCode": "06818",
+          "market": 116,
+          "name": "中国光大银行",
+          "weight": 1.59
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/931233closeweight.xls"
+    },
+    {
+      "code": "931722",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "0038.HK",
+          "quoteCode": "00038",
+          "market": 116,
+          "name": "第一拖拉机股份",
+          "weight": 0.189
+        },
+        {
+          "code": "0135.HK",
+          "quoteCode": "00135",
+          "market": 116,
+          "name": "昆仑能源",
+          "weight": 1.946
+        },
+        {
+          "code": "0144.HK",
+          "quoteCode": "00144",
+          "market": 116,
+          "name": "招商局港口",
+          "weight": 1.351
+        },
+        {
+          "code": "0297.HK",
+          "quoteCode": "00297",
+          "market": 116,
+          "name": "中化化肥",
+          "weight": 0.201
+        },
+        {
+          "code": "0316.HK",
+          "quoteCode": "00316",
+          "market": 116,
+          "name": "东方海外国际",
+          "weight": 1.557
+        },
+        {
+          "code": "0386.HK",
+          "quoteCode": "00386",
+          "market": 116,
+          "name": "中国石油化工股份",
+          "weight": 8.314
+        },
+        {
+          "code": "0390.HK",
+          "quoteCode": "00390",
+          "market": 116,
+          "name": "中国中铁",
+          "weight": 0.668
+        },
+        {
+          "code": "0506.HK",
+          "quoteCode": "00506",
+          "market": 116,
+          "name": "中国食品",
+          "weight": 0.169
+        },
+        {
+          "code": "0552.HK",
+          "quoteCode": "00552",
+          "market": 116,
+          "name": "中国通信服务",
+          "weight": 0.527
+        },
+        {
+          "code": "0598.HK",
+          "quoteCode": "00598",
+          "market": 116,
+          "name": "中国外运",
+          "weight": 0.886
+        },
+        {
+          "code": "0728.HK",
+          "quoteCode": "00728",
+          "market": 116,
+          "name": "中国电信",
+          "weight": 3.894
+        },
+        {
+          "code": "0762.HK",
+          "quoteCode": "00762",
+          "market": 116,
+          "name": "中国联通",
+          "weight": 2.06
+        },
+        {
+          "code": "0788.HK",
+          "quoteCode": "00788",
+          "market": 116,
+          "name": "中国铁塔",
+          "weight": 2.145
+        },
+        {
+          "code": "0836.HK",
+          "quoteCode": "00836",
+          "market": 116,
+          "name": "华润电力",
+          "weight": 2.303
+        },
+        {
+          "code": "0857.HK",
+          "quoteCode": "00857",
+          "market": 116,
+          "name": "中国石油股份",
+          "weight": 12.411
+        },
+        {
+          "code": "0883.HK",
+          "quoteCode": "00883",
+          "market": 116,
+          "name": "中国海洋石油",
+          "weight": 11.396
+        },
+        {
+          "code": "0916.HK",
+          "quoteCode": "00916",
+          "market": 116,
+          "name": "龙源电力",
+          "weight": 0.453
+        },
+        {
+          "code": "0934.HK",
+          "quoteCode": "00934",
+          "market": 116,
+          "name": "中石化冠德",
+          "weight": 0.268
+        },
+        {
+          "code": "0941.HK",
+          "quoteCode": "00941",
+          "market": 116,
+          "name": "中国移动",
+          "weight": 9.246
+        },
+        {
+          "code": "1072.HK",
+          "quoteCode": "01072",
+          "market": 116,
+          "name": "东方电气",
+          "weight": 0.274
+        },
+        {
+          "code": "1088.HK",
+          "quoteCode": "01088",
+          "market": 116,
+          "name": "中国神华",
+          "weight": 10.722
+        },
+        {
+          "code": "1099.HK",
+          "quoteCode": "01099",
+          "market": 116,
+          "name": "国药控股",
+          "weight": 0.892
+        },
+        {
+          "code": "1109.HK",
+          "quoteCode": "01109",
+          "market": 116,
+          "name": "华润置地",
+          "weight": 2.077
+        },
+        {
+          "code": "1138.HK",
+          "quoteCode": "01138",
+          "market": 116,
+          "name": "中远海能",
+          "weight": 1.172
+        },
+        {
+          "code": "1186.HK",
+          "quoteCode": "01186",
+          "market": 116,
+          "name": "中国铁建",
+          "weight": 0.588
+        },
+        {
+          "code": "1193.HK",
+          "quoteCode": "01193",
+          "market": 116,
+          "name": "华润燃气",
+          "weight": 0.654
+        },
+        {
+          "code": "1199.HK",
+          "quoteCode": "01199",
+          "market": 116,
+          "name": "中远海运港口",
+          "weight": 0.409
+        },
+        {
+          "code": "1258.HK",
+          "quoteCode": "01258",
+          "market": 116,
+          "name": "中国有色矿业",
+          "weight": 0.873
+        },
+        {
+          "code": "1618.HK",
+          "quoteCode": "01618",
+          "market": 116,
+          "name": "中国中冶",
+          "weight": 0.147
+        },
+        {
+          "code": "1766.HK",
+          "quoteCode": "01766",
+          "market": 116,
+          "name": "中国中车",
+          "weight": 1.279
+        },
+        {
+          "code": "1800.HK",
+          "quoteCode": "01800",
+          "market": 116,
+          "name": "中国交通建设",
+          "weight": 1.009
+        },
+        {
+          "code": "1811.HK",
+          "quoteCode": "01811",
+          "market": 116,
+          "name": "中广核新能源",
+          "weight": 0.129
+        },
+        {
+          "code": "1816.HK",
+          "quoteCode": "01816",
+          "market": 116,
+          "name": "中广核电力",
+          "weight": 1.274
+        },
+        {
+          "code": "1898.HK",
+          "quoteCode": "01898",
+          "market": 116,
+          "name": "中煤能源",
+          "weight": 1.633
+        },
+        {
+          "code": "1919.HK",
+          "quoteCode": "01919",
+          "market": 116,
+          "name": "中远海控",
+          "weight": 7.316
+        },
+        {
+          "code": "2380.HK",
+          "quoteCode": "02380",
+          "market": 116,
+          "name": "中国电力",
+          "weight": 0.465
+        },
+        {
+          "code": "2386.HK",
+          "quoteCode": "02386",
+          "market": 116,
+          "name": "中石化炼化工程",
+          "weight": 0.743
+        },
+        {
+          "code": "2600.HK",
+          "quoteCode": "02600",
+          "market": 116,
+          "name": "中国铝业",
+          "weight": 0.965
+        },
+        {
+          "code": "2666.HK",
+          "quoteCode": "02666",
+          "market": 116,
+          "name": "环球医疗",
+          "weight": 0.323
+        },
+        {
+          "code": "2866.HK",
+          "quoteCode": "02866",
+          "market": 116,
+          "name": "中远海发",
+          "weight": 0.158
+        },
+        {
+          "code": "3311.HK",
+          "quoteCode": "03311",
+          "market": 116,
+          "name": "中国建筑国际",
+          "weight": 1.101
+        },
+        {
+          "code": "3320.HK",
+          "quoteCode": "03320",
+          "market": 116,
+          "name": "华润医药",
+          "weight": 0.324
+        },
+        {
+          "code": "3323.HK",
+          "quoteCode": "03323",
+          "market": 116,
+          "name": "中国建材",
+          "weight": 0.565
+        },
+        {
+          "code": "3877.HK",
+          "quoteCode": "03877",
+          "market": 116,
+          "name": "中国船舶租赁",
+          "weight": 0.351
+        },
+        {
+          "code": "3898.HK",
+          "quoteCode": "03898",
+          "market": 116,
+          "name": "时代电气",
+          "weight": 0.404
+        },
+        {
+          "code": "3968.HK",
+          "quoteCode": "03968",
+          "market": 116,
+          "name": "招商银行",
+          "weight": 2.097
+        },
+        {
+          "code": "3969.HK",
+          "quoteCode": "03969",
+          "market": 116,
+          "name": "中国通号",
+          "weight": 0.344
+        },
+        {
+          "code": "3996.HK",
+          "quoteCode": "03996",
+          "market": 116,
+          "name": "中国能源建设",
+          "weight": 0.172
+        },
+        {
+          "code": "6869.HK",
+          "quoteCode": "06869",
+          "market": 116,
+          "name": "长飞光纤光缆",
+          "weight": 1.558
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/931722closeweight.xls"
+    },
+    {
+      "code": "932315",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000423",
+          "quoteCode": "000423",
+          "market": 0,
+          "name": "东阿阿胶",
+          "weight": 5.062
+        },
+        {
+          "code": "000612",
+          "quoteCode": "000612",
+          "market": 0,
+          "name": "焦作万方",
+          "weight": 2.258
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 5.441
+        },
+        {
+          "code": "000783",
+          "quoteCode": "000783",
+          "market": 0,
+          "name": "长江证券",
+          "weight": 1.514
+        },
+        {
+          "code": "000895",
+          "quoteCode": "000895",
+          "market": 0,
+          "name": "双汇发展",
+          "weight": 3.056
+        },
+        {
+          "code": "000975",
+          "quoteCode": "000975",
+          "market": 0,
+          "name": "山金国际",
+          "weight": 2.561
+        },
+        {
+          "code": "000987",
+          "quoteCode": "000987",
+          "market": 0,
+          "name": "越秀资本",
+          "weight": 0.758
+        },
+        {
+          "code": "001316",
+          "quoteCode": "001316",
+          "market": 0,
+          "name": "润贝航科",
+          "weight": 0.302
+        },
+        {
+          "code": "002033",
+          "quoteCode": "002033",
+          "market": 0,
+          "name": "丽江股份",
+          "weight": 0.474
+        },
+        {
+          "code": "002128",
+          "quoteCode": "002128",
+          "market": 0,
+          "name": "电投能源",
+          "weight": 7.729
+        },
+        {
+          "code": "002216",
+          "quoteCode": "002216",
+          "market": 0,
+          "name": "三全食品",
+          "weight": 0.121
+        },
+        {
+          "code": "002415",
+          "quoteCode": "002415",
+          "market": 0,
+          "name": "海康威视",
+          "weight": 5.137
+        },
+        {
+          "code": "002532",
+          "quoteCode": "002532",
+          "market": 0,
+          "name": "天山铝业",
+          "weight": 2.579
+        },
+        {
+          "code": "002555",
+          "quoteCode": "002555",
+          "market": 0,
+          "name": "三七互娱",
+          "weight": 5.343
+        },
+        {
+          "code": "002558",
+          "quoteCode": "002558",
+          "market": 0,
+          "name": "巨人网络",
+          "weight": 3.206
+        },
+        {
+          "code": "002690",
+          "quoteCode": "002690",
+          "market": 0,
+          "name": "美亚光电",
+          "weight": 1.291
+        },
+        {
+          "code": "002833",
+          "quoteCode": "002833",
+          "market": 0,
+          "name": "弘亚数控",
+          "weight": 0.239
+        },
+        {
+          "code": "002847",
+          "quoteCode": "002847",
+          "market": 0,
+          "name": "盐津铺子",
+          "weight": 0.288
+        },
+        {
+          "code": "003000",
+          "quoteCode": "003000",
+          "market": 0,
+          "name": "劲仔食品",
+          "weight": 0.073
+        },
+        {
+          "code": "300453",
+          "quoteCode": "300453",
+          "market": 0,
+          "name": "三鑫医疗",
+          "weight": 0.2
+        },
+        {
+          "code": "300628",
+          "quoteCode": "300628",
+          "market": 0,
+          "name": "亿联网络",
+          "weight": 4.675
+        },
+        {
+          "code": "300770",
+          "quoteCode": "300770",
+          "market": 0,
+          "name": "新媒股份",
+          "weight": 0.392
+        },
+        {
+          "code": "300832",
+          "quoteCode": "300832",
+          "market": 0,
+          "name": "新产业",
+          "weight": 0.989
+        },
+        {
+          "code": "600096",
+          "quoteCode": "600096",
+          "market": 1,
+          "name": "云天化",
+          "weight": 2.071
+        },
+        {
+          "code": "600183",
+          "quoteCode": "600183",
+          "market": 1,
+          "name": "生益科技",
+          "weight": 2.106
+        },
+        {
+          "code": "600236",
+          "quoteCode": "600236",
+          "market": 1,
+          "name": "桂冠电力",
+          "weight": 0.654
+        },
+        {
+          "code": "600285",
+          "quoteCode": "600285",
+          "market": 1,
+          "name": "羚锐制药",
+          "weight": 0.87
+        },
+        {
+          "code": "600351",
+          "quoteCode": "600351",
+          "market": 1,
+          "name": "亚宝药业",
+          "weight": 0.808
+        },
+        {
+          "code": "600415",
+          "quoteCode": "600415",
+          "market": 1,
+          "name": "小商品城",
+          "weight": 1.272
+        },
+        {
+          "code": "600519",
+          "quoteCode": "600519",
+          "market": 1,
+          "name": "贵州茅台",
+          "weight": 11.324
+        },
+        {
+          "code": "600901",
+          "quoteCode": "600901",
+          "market": 1,
+          "name": "江苏金租",
+          "weight": 0.652
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 3.225
+        },
+        {
+          "code": "601000",
+          "quoteCode": "601000",
+          "market": 1,
+          "name": "唐山港",
+          "weight": 2.272
+        },
+        {
+          "code": "601083",
+          "quoteCode": "601083",
+          "market": 1,
+          "name": "锦江航运",
+          "weight": 0.624
+        },
+        {
+          "code": "601600",
+          "quoteCode": "601600",
+          "market": 1,
+          "name": "中国铝业",
+          "weight": 5.682
+        },
+        {
+          "code": "601872",
+          "quoteCode": "601872",
+          "market": 1,
+          "name": "招商轮船",
+          "weight": 4.288
+        },
+        {
+          "code": "601958",
+          "quoteCode": "601958",
+          "market": 1,
+          "name": "金钼股份",
+          "weight": 1.488
+        },
+        {
+          "code": "603025",
+          "quoteCode": "603025",
+          "market": 1,
+          "name": "大豪科技",
+          "weight": 0.212
+        },
+        {
+          "code": "603132",
+          "quoteCode": "603132",
+          "market": 1,
+          "name": "金徽股份",
+          "weight": 0.14
+        },
+        {
+          "code": "603195",
+          "quoteCode": "603195",
+          "market": 1,
+          "name": "公牛集团",
+          "weight": 2.552
+        },
+        {
+          "code": "603288",
+          "quoteCode": "603288",
+          "market": 1,
+          "name": "海天味业",
+          "weight": 1.94
+        },
+        {
+          "code": "603317",
+          "quoteCode": "603317",
+          "market": 1,
+          "name": "天味食品",
+          "weight": 0.767
+        },
+        {
+          "code": "603871",
+          "quoteCode": "603871",
+          "market": 1,
+          "name": "嘉友国际",
+          "weight": 0.552
+        },
+        {
+          "code": "603948",
+          "quoteCode": "603948",
+          "market": 1,
+          "name": "建业股份",
+          "weight": 0.037
+        },
+        {
+          "code": "605099",
+          "quoteCode": "605099",
+          "market": 1,
+          "name": "共创草坪",
+          "weight": 0.151
+        },
+        {
+          "code": "605118",
+          "quoteCode": "605118",
+          "market": 1,
+          "name": "力鼎光电",
+          "weight": 0.2
+        },
+        {
+          "code": "605338",
+          "quoteCode": "605338",
+          "market": 1,
+          "name": "巴比食品",
+          "weight": 0.125
+        },
+        {
+          "code": "688188",
+          "quoteCode": "688188",
+          "market": 1,
+          "name": "柏楚电子",
+          "weight": 2.145
+        },
+        {
+          "code": "688580",
+          "quoteCode": "688580",
+          "market": 1,
+          "name": "伟思医疗",
+          "weight": 0.112
+        },
+        {
+          "code": "920509",
+          "quoteCode": "920509",
+          "market": 0,
+          "name": "同惠电子",
+          "weight": 0.044
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/932315closeweight.xls"
+    },
+    {
+      "code": "932422",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000001",
+          "quoteCode": "000001",
+          "market": 0,
+          "name": "平安银行",
+          "weight": 3.207
+        },
+        {
+          "code": "000333",
+          "quoteCode": "000333",
+          "market": 0,
+          "name": "美的集团",
+          "weight": 2.88
+        },
+        {
+          "code": "000423",
+          "quoteCode": "000423",
+          "market": 0,
+          "name": "东阿阿胶",
+          "weight": 2.107
+        },
+        {
+          "code": "000538",
+          "quoteCode": "000538",
+          "market": 0,
+          "name": "云南白药",
+          "weight": 1.639
+        },
+        {
+          "code": "000625",
+          "quoteCode": "000625",
+          "market": 0,
+          "name": "长安汽车",
+          "weight": 0.898
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 3.538
+        },
+        {
+          "code": "000999",
+          "quoteCode": "000999",
+          "market": 0,
+          "name": "华润三九",
+          "weight": 1.658
+        },
+        {
+          "code": "001965",
+          "quoteCode": "001965",
+          "market": 0,
+          "name": "招商公路",
+          "weight": 2.306
+        },
+        {
+          "code": "002007",
+          "quoteCode": "002007",
+          "market": 0,
+          "name": "华兰生物",
+          "weight": 1.377
+        },
+        {
+          "code": "002352",
+          "quoteCode": "002352",
+          "market": 0,
+          "name": "顺丰控股",
+          "weight": 0.9
+        },
+        {
+          "code": "003816",
+          "quoteCode": "003816",
+          "market": 0,
+          "name": "中国广核",
+          "weight": 1.395
+        },
+        {
+          "code": "600004",
+          "quoteCode": "600004",
+          "market": 1,
+          "name": "白云机场",
+          "weight": 0.935
+        },
+        {
+          "code": "600008",
+          "quoteCode": "600008",
+          "market": 1,
+          "name": "首创环保",
+          "weight": 1.97
+        },
+        {
+          "code": "600018",
+          "quoteCode": "600018",
+          "market": 1,
+          "name": "上港集团",
+          "weight": 2.025
+        },
+        {
+          "code": "600019",
+          "quoteCode": "600019",
+          "market": 1,
+          "name": "宝钢股份",
+          "weight": 2.212
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 3.136
+        },
+        {
+          "code": "600050",
+          "quoteCode": "600050",
+          "market": 1,
+          "name": "中国联通",
+          "weight": 1.533
+        },
+        {
+          "code": "600064",
+          "quoteCode": "600064",
+          "market": 1,
+          "name": "南京高科",
+          "weight": 2.312
+        },
+        {
+          "code": "600085",
+          "quoteCode": "600085",
+          "market": 1,
+          "name": "同仁堂",
+          "weight": 0.877
+        },
+        {
+          "code": "600177",
+          "quoteCode": "600177",
+          "market": 1,
+          "name": "雅戈尔",
+          "weight": 3.725
+        },
+        {
+          "code": "600332",
+          "quoteCode": "600332",
+          "market": 1,
+          "name": "白云山",
+          "weight": 1.346
+        },
+        {
+          "code": "600511",
+          "quoteCode": "600511",
+          "market": 1,
+          "name": "国药股份",
+          "weight": 1.389
+        },
+        {
+          "code": "600519",
+          "quoteCode": "600519",
+          "market": 1,
+          "name": "贵州茅台",
+          "weight": 1.637
+        },
+        {
+          "code": "600529",
+          "quoteCode": "600529",
+          "market": 1,
+          "name": "山东药玻",
+          "weight": 0.991
+        },
+        {
+          "code": "600535",
+          "quoteCode": "600535",
+          "market": 1,
+          "name": "天士力",
+          "weight": 1.314
+        },
+        {
+          "code": "600674",
+          "quoteCode": "600674",
+          "market": 1,
+          "name": "川投能源",
+          "weight": 1.711
+        },
+        {
+          "code": "600690",
+          "quoteCode": "600690",
+          "market": 1,
+          "name": "海尔智家",
+          "weight": 1.985
+        },
+        {
+          "code": "600795",
+          "quoteCode": "600795",
+          "market": 1,
+          "name": "国电电力",
+          "weight": 2.141
+        },
+        {
+          "code": "600886",
+          "quoteCode": "600886",
+          "market": 1,
+          "name": "国投电力",
+          "weight": 2.101
+        },
+        {
+          "code": "600900",
+          "quoteCode": "600900",
+          "market": 1,
+          "name": "长江电力",
+          "weight": 1.909
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 2.396
+        },
+        {
+          "code": "600998",
+          "quoteCode": "600998",
+          "market": 1,
+          "name": "九州通",
+          "weight": 2.036
+        },
+        {
+          "code": "601000",
+          "quoteCode": "601000",
+          "market": 1,
+          "name": "唐山港",
+          "weight": 2.887
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 2.291
+        },
+        {
+          "code": "601018",
+          "quoteCode": "601018",
+          "market": 1,
+          "name": "宁波港",
+          "weight": 1.601
+        },
+        {
+          "code": "601166",
+          "quoteCode": "601166",
+          "market": 1,
+          "name": "兴业银行",
+          "weight": 3.226
+        },
+        {
+          "code": "601186",
+          "quoteCode": "601186",
+          "market": 1,
+          "name": "中国铁建",
+          "weight": 1.866
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 3.446
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 3.021
+        },
+        {
+          "code": "601607",
+          "quoteCode": "601607",
+          "market": 1,
+          "name": "上海医药",
+          "weight": 1.171
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 2.838
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 2.477
+        },
+        {
+          "code": "601728",
+          "quoteCode": "601728",
+          "market": 1,
+          "name": "中国电信",
+          "weight": 2.314
+        },
+        {
+          "code": "601766",
+          "quoteCode": "601766",
+          "market": 1,
+          "name": "中国中车",
+          "weight": 1.857
+        },
+        {
+          "code": "601800",
+          "quoteCode": "601800",
+          "market": 1,
+          "name": "中国交建",
+          "weight": 1.483
+        },
+        {
+          "code": "601816",
+          "quoteCode": "601816",
+          "market": 1,
+          "name": "京沪高铁",
+          "weight": 1.214
+        },
+        {
+          "code": "601985",
+          "quoteCode": "601985",
+          "market": 1,
+          "name": "中国核电",
+          "weight": 1.153
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 2.892
+        },
+        {
+          "code": "603288",
+          "quoteCode": "603288",
+          "market": 1,
+          "name": "海天味业",
+          "weight": 1.146
+        },
+        {
+          "code": "688009",
+          "quoteCode": "688009",
+          "market": 1,
+          "name": "中国通号",
+          "weight": 1.531
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/932422closeweight.xls"
+    },
+    {
+      "code": "H30270",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000001",
+          "quoteCode": "000001",
+          "market": 0,
+          "name": "平安银行",
+          "weight": 2.529
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 2.093
+        },
+        {
+          "code": "000672",
+          "quoteCode": "000672",
+          "market": 0,
+          "name": "上峰材料",
+          "weight": 2.573
+        },
+        {
+          "code": "000708",
+          "quoteCode": "000708",
+          "market": 0,
+          "name": "中信特钢",
+          "weight": 1.334
+        },
+        {
+          "code": "002233",
+          "quoteCode": "002233",
+          "market": 0,
+          "name": "塔牌集团",
+          "weight": 1.694
+        },
+        {
+          "code": "002469",
+          "quoteCode": "002469",
+          "market": 0,
+          "name": "三维化学",
+          "weight": 1.34
+        },
+        {
+          "code": "002807",
+          "quoteCode": "002807",
+          "market": 0,
+          "name": "江阴银行",
+          "weight": 1.69
+        },
+        {
+          "code": "002839",
+          "quoteCode": "002839",
+          "market": 0,
+          "name": "张家港行",
+          "weight": 1.955
+        },
+        {
+          "code": "002966",
+          "quoteCode": "002966",
+          "market": 0,
+          "name": "苏州银行",
+          "weight": 2.165
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 1.812
+        },
+        {
+          "code": "600016",
+          "quoteCode": "600016",
+          "market": 1,
+          "name": "民生银行",
+          "weight": 2.034
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 1.887
+        },
+        {
+          "code": "600096",
+          "quoteCode": "600096",
+          "market": 1,
+          "name": "云天化",
+          "weight": 1.641
+        },
+        {
+          "code": "600350",
+          "quoteCode": "600350",
+          "market": 1,
+          "name": "山东高速",
+          "weight": 1.995
+        },
+        {
+          "code": "600461",
+          "quoteCode": "600461",
+          "market": 1,
+          "name": "洪城环境",
+          "weight": 1.442
+        },
+        {
+          "code": "600502",
+          "quoteCode": "600502",
+          "market": 1,
+          "name": "安徽建工",
+          "weight": 1.705
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.483
+        },
+        {
+          "code": "600757",
+          "quoteCode": "600757",
+          "market": 1,
+          "name": "长江传媒",
+          "weight": 1.548
+        },
+        {
+          "code": "600820",
+          "quoteCode": "600820",
+          "market": 1,
+          "name": "隧道股份",
+          "weight": 1.638
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 1.809
+        },
+        {
+          "code": "600873",
+          "quoteCode": "600873",
+          "market": 1,
+          "name": "梅花生物",
+          "weight": 1.227
+        },
+        {
+          "code": "600901",
+          "quoteCode": "600901",
+          "market": 1,
+          "name": "江苏金租",
+          "weight": 2.435
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 2.408
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 2.098
+        },
+        {
+          "code": "601001",
+          "quoteCode": "601001",
+          "market": 1,
+          "name": "晋控煤业",
+          "weight": 2.226
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 2.027
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 2.091
+        },
+        {
+          "code": "601101",
+          "quoteCode": "601101",
+          "market": 1,
+          "name": "昊华能源",
+          "weight": 2.895
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 1.961
+        },
+        {
+          "code": "601187",
+          "quoteCode": "601187",
+          "market": 1,
+          "name": "厦门银行",
+          "weight": 1.782
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 2.486
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 1.583
+        },
+        {
+          "code": "601318",
+          "quoteCode": "601318",
+          "market": 1,
+          "name": "中国平安",
+          "weight": 1.477
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 2.021
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 1.888
+        },
+        {
+          "code": "601577",
+          "quoteCode": "601577",
+          "market": 1,
+          "name": "长沙银行",
+          "weight": 2.109
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 1.729
+        },
+        {
+          "code": "601665",
+          "quoteCode": "601665",
+          "market": 1,
+          "name": "齐鲁银行",
+          "weight": 1.836
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 1.496
+        },
+        {
+          "code": "601717",
+          "quoteCode": "601717",
+          "market": 1,
+          "name": "中创智领",
+          "weight": 1.339
+        },
+        {
+          "code": "601825",
+          "quoteCode": "601825",
+          "market": 1,
+          "name": "沪农商行",
+          "weight": 2.33
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 2.395
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 2.977
+        },
+        {
+          "code": "601898",
+          "quoteCode": "601898",
+          "market": 1,
+          "name": "中煤能源",
+          "weight": 1.841
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 1.994
+        },
+        {
+          "code": "601963",
+          "quoteCode": "601963",
+          "market": 1,
+          "name": "重庆银行",
+          "weight": 1.9
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 2.043
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 2.197
+        },
+        {
+          "code": "603565",
+          "quoteCode": "603565",
+          "market": 1,
+          "name": "中谷物流",
+          "weight": 5.412
+        },
+        {
+          "code": "920599",
+          "quoteCode": "920599",
+          "market": 0,
+          "name": "同力股份",
+          "weight": 1.428
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/H30270closeweight.xls"
+    },
+    {
+      "code": "H50040",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "600007",
+          "quoteCode": "600007",
+          "market": 1,
+          "name": "中国国贸",
+          "weight": 2.309
+        },
+        {
+          "code": "600008",
+          "quoteCode": "600008",
+          "market": 1,
+          "name": "首创环保",
+          "weight": 1.505
+        },
+        {
+          "code": "600012",
+          "quoteCode": "600012",
+          "market": 1,
+          "name": "皖通高速",
+          "weight": 1.857
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 1.953
+        },
+        {
+          "code": "600016",
+          "quoteCode": "600016",
+          "market": 1,
+          "name": "民生银行",
+          "weight": 2.193
+        },
+        {
+          "code": "600035",
+          "quoteCode": "600035",
+          "market": 1,
+          "name": "楚天高速",
+          "weight": 1.509
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 2.034
+        },
+        {
+          "code": "600350",
+          "quoteCode": "600350",
+          "market": 1,
+          "name": "山东高速",
+          "weight": 2.149
+        },
+        {
+          "code": "600352",
+          "quoteCode": "600352",
+          "market": 1,
+          "name": "浙江龙盛",
+          "weight": 1.862
+        },
+        {
+          "code": "600377",
+          "quoteCode": "600377",
+          "market": 1,
+          "name": "宁沪高速",
+          "weight": 1.521
+        },
+        {
+          "code": "600461",
+          "quoteCode": "600461",
+          "market": 1,
+          "name": "洪城环境",
+          "weight": 1.554
+        },
+        {
+          "code": "600502",
+          "quoteCode": "600502",
+          "market": 1,
+          "name": "安徽建工",
+          "weight": 1.838
+        },
+        {
+          "code": "600582",
+          "quoteCode": "600582",
+          "market": 1,
+          "name": "天地科技",
+          "weight": 1.528
+        },
+        {
+          "code": "600642",
+          "quoteCode": "600642",
+          "market": 1,
+          "name": "申能股份",
+          "weight": 2.172
+        },
+        {
+          "code": "600710",
+          "quoteCode": "600710",
+          "market": 1,
+          "name": "苏美达",
+          "weight": 1.482
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.598
+        },
+        {
+          "code": "600750",
+          "quoteCode": "600750",
+          "market": 1,
+          "name": "华润江中",
+          "weight": 2.418
+        },
+        {
+          "code": "600820",
+          "quoteCode": "600820",
+          "market": 1,
+          "name": "隧道股份",
+          "weight": 1.765
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 1.95
+        },
+        {
+          "code": "600873",
+          "quoteCode": "600873",
+          "market": 1,
+          "name": "梅花生物",
+          "weight": 1.323
+        },
+        {
+          "code": "600887",
+          "quoteCode": "600887",
+          "market": 1,
+          "name": "伊利股份",
+          "weight": 1.713
+        },
+        {
+          "code": "600919",
+          "quoteCode": "600919",
+          "market": 1,
+          "name": "江苏银行",
+          "weight": 2.595
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 2.261
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 1.615
+        },
+        {
+          "code": "601009",
+          "quoteCode": "601009",
+          "market": 1,
+          "name": "南京银行",
+          "weight": 2.977
+        },
+        {
+          "code": "601077",
+          "quoteCode": "601077",
+          "market": 1,
+          "name": "渝农商行",
+          "weight": 2.252
+        },
+        {
+          "code": "601107",
+          "quoteCode": "601107",
+          "market": 1,
+          "name": "四川成渝",
+          "weight": 2.046
+        },
+        {
+          "code": "601128",
+          "quoteCode": "601128",
+          "market": 1,
+          "name": "常熟银行",
+          "weight": 1.586
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 2.113
+        },
+        {
+          "code": "601187",
+          "quoteCode": "601187",
+          "market": 1,
+          "name": "厦门银行",
+          "weight": 1.921
+        },
+        {
+          "code": "601229",
+          "quoteCode": "601229",
+          "market": 1,
+          "name": "上海银行",
+          "weight": 2.679
+        },
+        {
+          "code": "601288",
+          "quoteCode": "601288",
+          "market": 1,
+          "name": "农业银行",
+          "weight": 1.705
+        },
+        {
+          "code": "601318",
+          "quoteCode": "601318",
+          "market": 1,
+          "name": "中国平安",
+          "weight": 1.592
+        },
+        {
+          "code": "601328",
+          "quoteCode": "601328",
+          "market": 1,
+          "name": "交通银行",
+          "weight": 2.178
+        },
+        {
+          "code": "601369",
+          "quoteCode": "601369",
+          "market": 1,
+          "name": "陕鼓动力",
+          "weight": 1.873
+        },
+        {
+          "code": "601398",
+          "quoteCode": "601398",
+          "market": 1,
+          "name": "工商银行",
+          "weight": 2.034
+        },
+        {
+          "code": "601577",
+          "quoteCode": "601577",
+          "market": 1,
+          "name": "长沙银行",
+          "weight": 2.273
+        },
+        {
+          "code": "601658",
+          "quoteCode": "601658",
+          "market": 1,
+          "name": "邮储银行",
+          "weight": 1.863
+        },
+        {
+          "code": "601665",
+          "quoteCode": "601665",
+          "market": 1,
+          "name": "齐鲁银行",
+          "weight": 1.977
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 1.612
+        },
+        {
+          "code": "601717",
+          "quoteCode": "601717",
+          "market": 1,
+          "name": "中创智领",
+          "weight": 1.444
+        },
+        {
+          "code": "601825",
+          "quoteCode": "601825",
+          "market": 1,
+          "name": "沪农商行",
+          "weight": 2.51
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 2.581
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 3.209
+        },
+        {
+          "code": "601939",
+          "quoteCode": "601939",
+          "market": 1,
+          "name": "建设银行",
+          "weight": 2.148
+        },
+        {
+          "code": "601963",
+          "quoteCode": "601963",
+          "market": 1,
+          "name": "重庆银行",
+          "weight": 2.047
+        },
+        {
+          "code": "601988",
+          "quoteCode": "601988",
+          "market": 1,
+          "name": "中国银行",
+          "weight": 2.201
+        },
+        {
+          "code": "601998",
+          "quoteCode": "601998",
+          "market": 1,
+          "name": "中信银行",
+          "weight": 2.367
+        },
+        {
+          "code": "603323",
+          "quoteCode": "603323",
+          "market": 1,
+          "name": "苏农银行",
+          "weight": 1.562
+        },
+        {
+          "code": "605377",
+          "quoteCode": "605377",
+          "market": 1,
+          "name": "华旺科技",
+          "weight": 2.547
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/H50040closeweight.xls"
+    },
+    {
+      "code": "930914",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "0005.HK",
+          "quoteCode": "00005",
+          "market": 116,
+          "name": "汇丰控股",
+          "weight": 3.488
+        },
+        {
+          "code": "0257.HK",
+          "quoteCode": "00257",
+          "market": 116,
+          "name": "光大环境",
+          "weight": 2.576
+        },
+        {
+          "code": "0288.HK",
+          "quoteCode": "00288",
+          "market": 116,
+          "name": "万洲国际",
+          "weight": 2.409
+        },
+        {
+          "code": "0316.HK",
+          "quoteCode": "00316",
+          "market": 116,
+          "name": "东方海外国际",
+          "weight": 3.708
+        },
+        {
+          "code": "0371.HK",
+          "quoteCode": "00371",
+          "market": 116,
+          "name": "北控水务集团",
+          "weight": 1.709
+        },
+        {
+          "code": "0386.HK",
+          "quoteCode": "00386",
+          "market": 116,
+          "name": "中国石油化工股份",
+          "weight": 3.213
+        },
+        {
+          "code": "0551.HK",
+          "quoteCode": "00551",
+          "market": 116,
+          "name": "裕元集团",
+          "weight": 3.291
+        },
+        {
+          "code": "0728.HK",
+          "quoteCode": "00728",
+          "market": 116,
+          "name": "中国电信",
+          "weight": 2.038
+        },
+        {
+          "code": "0762.HK",
+          "quoteCode": "00762",
+          "market": 116,
+          "name": "中国联通",
+          "weight": 1.609
+        },
+        {
+          "code": "0857.HK",
+          "quoteCode": "00857",
+          "market": 116,
+          "name": "中国石油股份",
+          "weight": 4.282
+        },
+        {
+          "code": "0883.HK",
+          "quoteCode": "00883",
+          "market": 116,
+          "name": "中国海洋石油",
+          "weight": 4.16
+        },
+        {
+          "code": "0939.HK",
+          "quoteCode": "00939",
+          "market": 116,
+          "name": "建设银行",
+          "weight": 4.252
+        },
+        {
+          "code": "0941.HK",
+          "quoteCode": "00941",
+          "market": 116,
+          "name": "中国移动",
+          "weight": 2.692
+        },
+        {
+          "code": "0998.HK",
+          "quoteCode": "00998",
+          "market": 116,
+          "name": "中信银行",
+          "weight": 3.361
+        },
+        {
+          "code": "1088.HK",
+          "quoteCode": "01088",
+          "market": 116,
+          "name": "中国神华",
+          "weight": 4.115
+        },
+        {
+          "code": "1288.HK",
+          "quoteCode": "01288",
+          "market": 116,
+          "name": "农业银行",
+          "weight": 3.598
+        },
+        {
+          "code": "1308.HK",
+          "quoteCode": "01308",
+          "market": 116,
+          "name": "海丰国际",
+          "weight": 6.224
+        },
+        {
+          "code": "1398.HK",
+          "quoteCode": "01398",
+          "market": 116,
+          "name": "工商银行",
+          "weight": 3.879
+        },
+        {
+          "code": "1800.HK",
+          "quoteCode": "01800",
+          "market": 116,
+          "name": "中国交通建设",
+          "weight": 1.888
+        },
+        {
+          "code": "1898.HK",
+          "quoteCode": "01898",
+          "market": 116,
+          "name": "中煤能源",
+          "weight": 3.246
+        },
+        {
+          "code": "1908.HK",
+          "quoteCode": "01908",
+          "market": 116,
+          "name": "建发国际集团",
+          "weight": 2.447
+        },
+        {
+          "code": "1919.HK",
+          "quoteCode": "01919",
+          "market": 116,
+          "name": "中远海控",
+          "weight": 7.495
+        },
+        {
+          "code": "1988.HK",
+          "quoteCode": "01988",
+          "market": 116,
+          "name": "民生银行",
+          "weight": 3.29
+        },
+        {
+          "code": "2328.HK",
+          "quoteCode": "02328",
+          "market": 116,
+          "name": "中国财险",
+          "weight": 2.371
+        },
+        {
+          "code": "2388.HK",
+          "quoteCode": "02388",
+          "market": 116,
+          "name": "中银香港",
+          "weight": 3.822
+        },
+        {
+          "code": "3360.HK",
+          "quoteCode": "03360",
+          "market": 116,
+          "name": "远东宏信",
+          "weight": 3.369
+        },
+        {
+          "code": "3808.HK",
+          "quoteCode": "03808",
+          "market": 116,
+          "name": "中国重汽",
+          "weight": 4.025
+        },
+        {
+          "code": "3988.HK",
+          "quoteCode": "03988",
+          "market": 116,
+          "name": "中国银行",
+          "weight": 3.368
+        },
+        {
+          "code": "6818.HK",
+          "quoteCode": "06818",
+          "market": 116,
+          "name": "中国光大银行",
+          "weight": 2.256
+        },
+        {
+          "code": "6862.HK",
+          "quoteCode": "06862",
+          "market": 116,
+          "name": "海底捞",
+          "weight": 1.818
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/930914closeweight.xls"
+    },
+    {
+      "code": "932039",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000026",
+          "quoteCode": "000026",
+          "market": 0,
+          "name": "飞亚达",
+          "weight": 1.522
+        },
+        {
+          "code": "000550",
+          "quoteCode": "000550",
+          "market": 0,
+          "name": "江铃汽车",
+          "weight": 1.275
+        },
+        {
+          "code": "000591",
+          "quoteCode": "000591",
+          "market": 0,
+          "name": "太阳能",
+          "weight": 1.274
+        },
+        {
+          "code": "000731",
+          "quoteCode": "000731",
+          "market": 0,
+          "name": "四川美丰",
+          "weight": 2.12
+        },
+        {
+          "code": "000786",
+          "quoteCode": "000786",
+          "market": 0,
+          "name": "北新建材",
+          "weight": 0.879
+        },
+        {
+          "code": "000830",
+          "quoteCode": "000830",
+          "market": 0,
+          "name": "鲁西化工",
+          "weight": 1.024
+        },
+        {
+          "code": "000928",
+          "quoteCode": "000928",
+          "market": 0,
+          "name": "中钢国际",
+          "weight": 1.747
+        },
+        {
+          "code": "001872",
+          "quoteCode": "001872",
+          "market": 0,
+          "name": "招商港口",
+          "weight": 2.064
+        },
+        {
+          "code": "001965",
+          "quoteCode": "001965",
+          "market": 0,
+          "name": "招商公路",
+          "weight": 2.181
+        },
+        {
+          "code": "002080",
+          "quoteCode": "002080",
+          "market": 0,
+          "name": "中材科技",
+          "weight": 1.253
+        },
+        {
+          "code": "002128",
+          "quoteCode": "002128",
+          "market": 0,
+          "name": "电投能源",
+          "weight": 2.135
+        },
+        {
+          "code": "002415",
+          "quoteCode": "002415",
+          "market": 0,
+          "name": "海康威视",
+          "weight": 1.422
+        },
+        {
+          "code": "003816",
+          "quoteCode": "003816",
+          "market": 0,
+          "name": "中国广核",
+          "weight": 1.538
+        },
+        {
+          "code": "600019",
+          "quoteCode": "600019",
+          "market": 1,
+          "name": "宝钢股份",
+          "weight": 1.837
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 2.647
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 2.501
+        },
+        {
+          "code": "600048",
+          "quoteCode": "600048",
+          "market": 1,
+          "name": "保利发展",
+          "weight": 1.336
+        },
+        {
+          "code": "600176",
+          "quoteCode": "600176",
+          "market": 1,
+          "name": "中国巨石",
+          "weight": 2.528
+        },
+        {
+          "code": "600236",
+          "quoteCode": "600236",
+          "market": 1,
+          "name": "桂冠电力",
+          "weight": 1.978
+        },
+        {
+          "code": "600328",
+          "quoteCode": "600328",
+          "market": 1,
+          "name": "中盐化工",
+          "weight": 0.951
+        },
+        {
+          "code": "600428",
+          "quoteCode": "600428",
+          "market": 1,
+          "name": "中远海特",
+          "weight": 2.852
+        },
+        {
+          "code": "600489",
+          "quoteCode": "600489",
+          "market": 1,
+          "name": "中金黄金",
+          "weight": 1.15
+        },
+        {
+          "code": "600508",
+          "quoteCode": "600508",
+          "market": 1,
+          "name": "上海能源",
+          "weight": 1.687
+        },
+        {
+          "code": "600582",
+          "quoteCode": "600582",
+          "market": 1,
+          "name": "天地科技",
+          "weight": 1.771
+        },
+        {
+          "code": "600710",
+          "quoteCode": "600710",
+          "market": 1,
+          "name": "苏美达",
+          "weight": 1.912
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 1.98
+        },
+        {
+          "code": "600795",
+          "quoteCode": "600795",
+          "market": 1,
+          "name": "国电电力",
+          "weight": 1.355
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 2.393
+        },
+        {
+          "code": "600886",
+          "quoteCode": "600886",
+          "market": 1,
+          "name": "国投电力",
+          "weight": 1.606
+        },
+        {
+          "code": "600900",
+          "quoteCode": "600900",
+          "market": 1,
+          "name": "长江电力",
+          "weight": 1.721
+        },
+        {
+          "code": "600916",
+          "quoteCode": "600916",
+          "market": 1,
+          "name": "中国黄金",
+          "weight": 1.491
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 3.219
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 1.979
+        },
+        {
+          "code": "600968",
+          "quoteCode": "600968",
+          "market": 1,
+          "name": "海油发展",
+          "weight": 1.583
+        },
+        {
+          "code": "600970",
+          "quoteCode": "600970",
+          "market": 1,
+          "name": "中材国际",
+          "weight": 1.349
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 3.375
+        },
+        {
+          "code": "601186",
+          "quoteCode": "601186",
+          "market": 1,
+          "name": "中国铁建",
+          "weight": 1.332
+        },
+        {
+          "code": "601390",
+          "quoteCode": "601390",
+          "market": 1,
+          "name": "中国中铁",
+          "weight": 1.135
+        },
+        {
+          "code": "601598",
+          "quoteCode": "601598",
+          "market": 1,
+          "name": "中国外运",
+          "weight": 2.908
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 1.954
+        },
+        {
+          "code": "601728",
+          "quoteCode": "601728",
+          "market": 1,
+          "name": "中国电信",
+          "weight": 1.766
+        },
+        {
+          "code": "601766",
+          "quoteCode": "601766",
+          "market": 1,
+          "name": "中国中车",
+          "weight": 1.319
+        },
+        {
+          "code": "601800",
+          "quoteCode": "601800",
+          "market": 1,
+          "name": "中国交建",
+          "weight": 1.017
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 4.256
+        },
+        {
+          "code": "601872",
+          "quoteCode": "601872",
+          "market": 1,
+          "name": "招商轮船",
+          "weight": 3.555
+        },
+        {
+          "code": "601898",
+          "quoteCode": "601898",
+          "market": 1,
+          "name": "中煤能源",
+          "weight": 2.054
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 9.326
+        },
+        {
+          "code": "603013",
+          "quoteCode": "603013",
+          "market": 1,
+          "name": "亚普股份",
+          "weight": 0.6
+        },
+        {
+          "code": "603128",
+          "quoteCode": "603128",
+          "market": 1,
+          "name": "华贸物流",
+          "weight": 1.779
+        },
+        {
+          "code": "688009",
+          "quoteCode": "688009",
+          "market": 1,
+          "name": "中国通号",
+          "weight": 1.365
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/932039closeweight.xls"
+    },
+    {
+      "code": "930839",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "0002.HK",
+          "quoteCode": "00002",
+          "market": 116,
+          "name": "中电控股",
+          "weight": 9.092
+        },
+        {
+          "code": "0006.HK",
+          "quoteCode": "00006",
+          "market": 116,
+          "name": "电能实业",
+          "weight": 7.815
+        },
+        {
+          "code": "0135.HK",
+          "quoteCode": "00135",
+          "market": 116,
+          "name": "昆仑能源",
+          "weight": 2.715
+        },
+        {
+          "code": "0220.HK",
+          "quoteCode": "00220",
+          "market": 116,
+          "name": "统一企业中国",
+          "weight": 0.894
+        },
+        {
+          "code": "0288.HK",
+          "quoteCode": "00288",
+          "market": 116,
+          "name": "万洲国际",
+          "weight": 5.862
+        },
+        {
+          "code": "0512.HK",
+          "quoteCode": "00512",
+          "market": 116,
+          "name": "远大医药",
+          "weight": 0.426
+        },
+        {
+          "code": "0551.HK",
+          "quoteCode": "00551",
+          "market": 116,
+          "name": "裕元集团",
+          "weight": 1.421
+        },
+        {
+          "code": "0867.HK",
+          "quoteCode": "00867",
+          "market": 116,
+          "name": "康哲药业",
+          "weight": 0.483
+        },
+        {
+          "code": "0883.HK",
+          "quoteCode": "00883",
+          "market": 116,
+          "name": "中国海洋石油",
+          "weight": 18.319
+        },
+        {
+          "code": "1044.HK",
+          "quoteCode": "01044",
+          "market": 116,
+          "name": "恒安国际",
+          "weight": 1.116
+        },
+        {
+          "code": "1088.HK",
+          "quoteCode": "01088",
+          "market": 116,
+          "name": "中国神华",
+          "weight": 11.491
+        },
+        {
+          "code": "1093.HK",
+          "quoteCode": "01093",
+          "market": 116,
+          "name": "石药集团",
+          "weight": 3.449
+        },
+        {
+          "code": "1258.HK",
+          "quoteCode": "01258",
+          "market": 116,
+          "name": "中国有色矿业",
+          "weight": 1.219
+        },
+        {
+          "code": "1339.HK",
+          "quoteCode": "01339",
+          "market": 116,
+          "name": "中国人民保险集团",
+          "weight": 2.791
+        },
+        {
+          "code": "1368.HK",
+          "quoteCode": "01368",
+          "market": 116,
+          "name": "特步国际",
+          "weight": 0.331
+        },
+        {
+          "code": "1378.HK",
+          "quoteCode": "01378",
+          "market": 116,
+          "name": "中国宏桥",
+          "weight": 6.82
+        },
+        {
+          "code": "1876.HK",
+          "quoteCode": "01876",
+          "market": 116,
+          "name": "百威亚太",
+          "weight": 0.499
+        },
+        {
+          "code": "2313.HK",
+          "quoteCode": "02313",
+          "market": 116,
+          "name": "申洲国际",
+          "weight": 1.65
+        },
+        {
+          "code": "2328.HK",
+          "quoteCode": "02328",
+          "market": 116,
+          "name": "中国财险",
+          "weight": 9.493
+        },
+        {
+          "code": "2600.HK",
+          "quoteCode": "02600",
+          "market": 116,
+          "name": "中国铝业",
+          "weight": 1.346
+        },
+        {
+          "code": "3606.HK",
+          "quoteCode": "03606",
+          "market": 116,
+          "name": "福耀玻璃",
+          "weight": 1.725
+        },
+        {
+          "code": "3898.HK",
+          "quoteCode": "03898",
+          "market": 116,
+          "name": "时代电气",
+          "weight": 0.564
+        },
+        {
+          "code": "3933.HK",
+          "quoteCode": "03933",
+          "market": 116,
+          "name": "联邦制药",
+          "weight": 0.576
+        },
+        {
+          "code": "3939.HK",
+          "quoteCode": "03939",
+          "market": 116,
+          "name": "万国黄金集团",
+          "weight": 1.676
+        },
+        {
+          "code": "3998.HK",
+          "quoteCode": "03998",
+          "market": 116,
+          "name": "波司登",
+          "weight": 1.709
+        },
+        {
+          "code": "6110.HK",
+          "quoteCode": "06110",
+          "market": 116,
+          "name": "滔搏",
+          "weight": 0.211
+        },
+        {
+          "code": "6186.HK",
+          "quoteCode": "06186",
+          "market": 116,
+          "name": "中国飞鹤",
+          "weight": 1.115
+        },
+        {
+          "code": "6690.HK",
+          "quoteCode": "06690",
+          "market": 116,
+          "name": "海尔智家",
+          "weight": 3.12
+        },
+        {
+          "code": "6862.HK",
+          "quoteCode": "06862",
+          "market": 116,
+          "name": "海底捞",
+          "weight": 1.84
+        },
+        {
+          "code": "9985.HK",
+          "quoteCode": "09985",
+          "market": 116,
+          "name": "卫龙美味",
+          "weight": 0.236
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/930839closeweight.xls"
+    },
+    {
+      "code": "932305",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000333",
+          "quoteCode": "000333",
+          "market": 0,
+          "name": "美的集团",
+          "weight": 2.914
+        },
+        {
+          "code": "000429",
+          "quoteCode": "000429",
+          "market": 0,
+          "name": "粤高速A",
+          "weight": 2.73
+        },
+        {
+          "code": "000543",
+          "quoteCode": "000543",
+          "market": 0,
+          "name": "皖能电力",
+          "weight": 1.462
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 2.86
+        },
+        {
+          "code": "000719",
+          "quoteCode": "000719",
+          "market": 0,
+          "name": "中原传媒",
+          "weight": 1.817
+        },
+        {
+          "code": "000848",
+          "quoteCode": "000848",
+          "market": 0,
+          "name": "承德露露",
+          "weight": 2.122
+        },
+        {
+          "code": "000915",
+          "quoteCode": "000915",
+          "market": 0,
+          "name": "华特达因",
+          "weight": 2.145
+        },
+        {
+          "code": "000921",
+          "quoteCode": "000921",
+          "market": 0,
+          "name": "海信家电",
+          "weight": 2.024
+        },
+        {
+          "code": "002004",
+          "quoteCode": "002004",
+          "market": 0,
+          "name": "华邦健康",
+          "weight": 1.446
+        },
+        {
+          "code": "002032",
+          "quoteCode": "002032",
+          "market": 0,
+          "name": "苏泊尔",
+          "weight": 3.045
+        },
+        {
+          "code": "002572",
+          "quoteCode": "002572",
+          "market": 0,
+          "name": "索菲亚",
+          "weight": 1.711
+        },
+        {
+          "code": "002582",
+          "quoteCode": "002582",
+          "market": 0,
+          "name": "好想你",
+          "weight": 0.948
+        },
+        {
+          "code": "002867",
+          "quoteCode": "002867",
+          "market": 0,
+          "name": "周大生",
+          "weight": 1.24
+        },
+        {
+          "code": "002884",
+          "quoteCode": "002884",
+          "market": 0,
+          "name": "凌霄泵业",
+          "weight": 1.901
+        },
+        {
+          "code": "300406",
+          "quoteCode": "300406",
+          "market": 0,
+          "name": "九强生物",
+          "weight": 2.521
+        },
+        {
+          "code": "600015",
+          "quoteCode": "600015",
+          "market": 1,
+          "name": "华夏银行",
+          "weight": 2.4
+        },
+        {
+          "code": "600039",
+          "quoteCode": "600039",
+          "market": 1,
+          "name": "四川路桥",
+          "weight": 2.038
+        },
+        {
+          "code": "600066",
+          "quoteCode": "600066",
+          "market": 1,
+          "name": "宇通客车",
+          "weight": 1.466
+        },
+        {
+          "code": "600153",
+          "quoteCode": "600153",
+          "market": 1,
+          "name": "建发股份",
+          "weight": 1.754
+        },
+        {
+          "code": "600210",
+          "quoteCode": "600210",
+          "market": 1,
+          "name": "紫江企业",
+          "weight": 1.59
+        },
+        {
+          "code": "600285",
+          "quoteCode": "600285",
+          "market": 1,
+          "name": "羚锐制药",
+          "weight": 2.361
+        },
+        {
+          "code": "600329",
+          "quoteCode": "600329",
+          "market": 1,
+          "name": "达仁堂",
+          "weight": 1.701
+        },
+        {
+          "code": "600398",
+          "quoteCode": "600398",
+          "market": 1,
+          "name": "海澜之家",
+          "weight": 2.354
+        },
+        {
+          "code": "600461",
+          "quoteCode": "600461",
+          "market": 1,
+          "name": "洪城环境",
+          "weight": 2.343
+        },
+        {
+          "code": "600496",
+          "quoteCode": "600496",
+          "market": 1,
+          "name": "精工钢构",
+          "weight": 1.189
+        },
+        {
+          "code": "600566",
+          "quoteCode": "600566",
+          "market": 1,
+          "name": "济川药业",
+          "weight": 2.599
+        },
+        {
+          "code": "600582",
+          "quoteCode": "600582",
+          "market": 1,
+          "name": "天地科技",
+          "weight": 2.748
+        },
+        {
+          "code": "600642",
+          "quoteCode": "600642",
+          "market": 1,
+          "name": "申能股份",
+          "weight": 2.895
+        },
+        {
+          "code": "600694",
+          "quoteCode": "600694",
+          "market": 1,
+          "name": "大商股份",
+          "weight": 1.944
+        },
+        {
+          "code": "600741",
+          "quoteCode": "600741",
+          "market": 1,
+          "name": "华域汽车",
+          "weight": 1.893
+        },
+        {
+          "code": "600757",
+          "quoteCode": "600757",
+          "market": 1,
+          "name": "长江传媒",
+          "weight": 2.329
+        },
+        {
+          "code": "600803",
+          "quoteCode": "600803",
+          "market": 1,
+          "name": "新奥股份",
+          "weight": 1.729
+        },
+        {
+          "code": "600809",
+          "quoteCode": "600809",
+          "market": 1,
+          "name": "山西汾酒",
+          "weight": 1.455
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 2.501
+        },
+        {
+          "code": "600970",
+          "quoteCode": "600970",
+          "market": 1,
+          "name": "中材国际",
+          "weight": 1.502
+        },
+        {
+          "code": "601107",
+          "quoteCode": "601107",
+          "market": 1,
+          "name": "四川成渝",
+          "weight": 2.085
+        },
+        {
+          "code": "601169",
+          "quoteCode": "601169",
+          "market": 1,
+          "name": "北京银行",
+          "weight": 3.352
+        },
+        {
+          "code": "601216",
+          "quoteCode": "601216",
+          "market": 1,
+          "name": "君正集团",
+          "weight": 1.624
+        },
+        {
+          "code": "601566",
+          "quoteCode": "601566",
+          "market": 1,
+          "name": "九牧王",
+          "weight": 0.821
+        },
+        {
+          "code": "601668",
+          "quoteCode": "601668",
+          "market": 1,
+          "name": "中国建筑",
+          "weight": 3.462
+        },
+        {
+          "code": "601717",
+          "quoteCode": "601717",
+          "market": 1,
+          "name": "中创智领",
+          "weight": 1.479
+        },
+        {
+          "code": "601838",
+          "quoteCode": "601838",
+          "market": 1,
+          "name": "成都银行",
+          "weight": 2.612
+        },
+        {
+          "code": "601997",
+          "quoteCode": "601997",
+          "market": 1,
+          "name": "贵阳银行",
+          "weight": 2.598
+        },
+        {
+          "code": "603165",
+          "quoteCode": "603165",
+          "market": 1,
+          "name": "荣晟环保",
+          "weight": 1.072
+        },
+        {
+          "code": "603167",
+          "quoteCode": "603167",
+          "market": 1,
+          "name": "渤海轮渡",
+          "weight": 1.93
+        },
+        {
+          "code": "603816",
+          "quoteCode": "603816",
+          "market": 1,
+          "name": "顾家家居",
+          "weight": 1.261
+        },
+        {
+          "code": "603855",
+          "quoteCode": "603855",
+          "market": 1,
+          "name": "华荣股份",
+          "weight": 1.843
+        },
+        {
+          "code": "603886",
+          "quoteCode": "603886",
+          "market": 1,
+          "name": "元祖股份",
+          "weight": 1.828
+        },
+        {
+          "code": "603967",
+          "quoteCode": "603967",
+          "market": 1,
+          "name": "中创物流",
+          "weight": 1.243
+        },
+        {
+          "code": "605338",
+          "quoteCode": "605338",
+          "market": 1,
+          "name": "巴比食品",
+          "weight": 1.116
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/932305closeweight.xls"
+    },
+    {
+      "code": "H30366",
+      "weightDate": "20261030",
+      "constituents": [
+        {
+          "code": "000157",
+          "quoteCode": "000157",
+          "market": 0,
+          "name": "中联重科",
+          "weight": 1.161
+        },
+        {
+          "code": "000333",
+          "quoteCode": "000333",
+          "market": 0,
+          "name": "美的集团",
+          "weight": 8.422
+        },
+        {
+          "code": "000408",
+          "quoteCode": "000408",
+          "market": 0,
+          "name": "藏格矿业",
+          "weight": 2.079
+        },
+        {
+          "code": "000429",
+          "quoteCode": "000429",
+          "market": 0,
+          "name": "粤高速A",
+          "weight": 0.294
+        },
+        {
+          "code": "000651",
+          "quoteCode": "000651",
+          "market": 0,
+          "name": "格力电器",
+          "weight": 6.519
+        },
+        {
+          "code": "000672",
+          "quoteCode": "000672",
+          "market": 0,
+          "name": "上峰材料",
+          "weight": 0.246
+        },
+        {
+          "code": "000895",
+          "quoteCode": "000895",
+          "market": 0,
+          "name": "双汇发展",
+          "weight": 1.133
+        },
+        {
+          "code": "000983",
+          "quoteCode": "000983",
+          "market": 0,
+          "name": "山西焦煤",
+          "weight": 0.719
+        },
+        {
+          "code": "002043",
+          "quoteCode": "002043",
+          "market": 0,
+          "name": "兔宝宝",
+          "weight": 0.266
+        },
+        {
+          "code": "002154",
+          "quoteCode": "002154",
+          "market": 0,
+          "name": "报喜鸟",
+          "weight": 0.14
+        },
+        {
+          "code": "002233",
+          "quoteCode": "002233",
+          "market": 0,
+          "name": "塔牌集团",
+          "weight": 0.243
+        },
+        {
+          "code": "002267",
+          "quoteCode": "002267",
+          "market": 0,
+          "name": "陕天然气",
+          "weight": 0.132
+        },
+        {
+          "code": "002367",
+          "quoteCode": "002367",
+          "market": 0,
+          "name": "康力电梯",
+          "weight": 0.082
+        },
+        {
+          "code": "002372",
+          "quoteCode": "002372",
+          "market": 0,
+          "name": "伟星新材",
+          "weight": 0.211
+        },
+        {
+          "code": "002469",
+          "quoteCode": "002469",
+          "market": 0,
+          "name": "三维化学",
+          "weight": 0.112
+        },
+        {
+          "code": "002533",
+          "quoteCode": "002533",
+          "market": 0,
+          "name": "金杯电工",
+          "weight": 0.185
+        },
+        {
+          "code": "002540",
+          "quoteCode": "002540",
+          "market": 0,
+          "name": "亚太科技",
+          "weight": 0.124
+        },
+        {
+          "code": "002563",
+          "quoteCode": "002563",
+          "market": 0,
+          "name": "森马服饰",
+          "weight": 0.186
+        },
+        {
+          "code": "002572",
+          "quoteCode": "002572",
+          "market": 0,
+          "name": "索菲亚",
+          "weight": 0.175
+        },
+        {
+          "code": "002601",
+          "quoteCode": "002601",
+          "market": 0,
+          "name": "龙佰集团",
+          "weight": 1.04
+        },
+        {
+          "code": "002658",
+          "quoteCode": "002658",
+          "market": 0,
+          "name": "雪迪龙",
+          "weight": 0.081
+        },
+        {
+          "code": "002737",
+          "quoteCode": "002737",
+          "market": 0,
+          "name": "葵花药业",
+          "weight": 0.126
+        },
+        {
+          "code": "002756",
+          "quoteCode": "002756",
+          "market": 0,
+          "name": "永兴材料",
+          "weight": 0.49
+        },
+        {
+          "code": "002895",
+          "quoteCode": "002895",
+          "market": 0,
+          "name": "川恒股份",
+          "weight": 0.368
+        },
+        {
+          "code": "301109",
+          "quoteCode": "301109",
+          "market": 0,
+          "name": "军信股份",
+          "weight": 0.142
+        },
+        {
+          "code": "600012",
+          "quoteCode": "600012",
+          "market": 1,
+          "name": "皖通高速",
+          "weight": 0.239
+        },
+        {
+          "code": "600028",
+          "quoteCode": "600028",
+          "market": 1,
+          "name": "中国石化",
+          "weight": 3.478
+        },
+        {
+          "code": "600036",
+          "quoteCode": "600036",
+          "market": 1,
+          "name": "招商银行",
+          "weight": 7.891
+        },
+        {
+          "code": "600039",
+          "quoteCode": "600039",
+          "market": 1,
+          "name": "四川路桥",
+          "weight": 0.841
+        },
+        {
+          "code": "600057",
+          "quoteCode": "600057",
+          "market": 1,
+          "name": "厦门象屿",
+          "weight": 0.257
+        },
+        {
+          "code": "600096",
+          "quoteCode": "600096",
+          "market": 1,
+          "name": "云天化",
+          "weight": 1.158
+        },
+        {
+          "code": "600123",
+          "quoteCode": "600123",
+          "market": 1,
+          "name": "兰花科创",
+          "weight": 0.207
+        },
+        {
+          "code": "600153",
+          "quoteCode": "600153",
+          "market": 1,
+          "name": "建发股份",
+          "weight": 0.544
+        },
+        {
+          "code": "600177",
+          "quoteCode": "600177",
+          "market": 1,
+          "name": "雅戈尔",
+          "weight": 0.758
+        },
+        {
+          "code": "600188",
+          "quoteCode": "600188",
+          "market": 1,
+          "name": "兖矿能源",
+          "weight": 1.364
+        },
+        {
+          "code": "600210",
+          "quoteCode": "600210",
+          "market": 1,
+          "name": "紫江企业",
+          "weight": 0.295
+        },
+        {
+          "code": "600273",
+          "quoteCode": "600273",
+          "market": 1,
+          "name": "嘉化能源",
+          "weight": 0.19
+        },
+        {
+          "code": "600282",
+          "quoteCode": "600282",
+          "market": 1,
+          "name": "南钢股份",
+          "weight": 0.426
+        },
+        {
+          "code": "600295",
+          "quoteCode": "600295",
+          "market": 1,
+          "name": "鄂尔多斯",
+          "weight": 0.364
+        },
+        {
+          "code": "600350",
+          "quoteCode": "600350",
+          "market": 1,
+          "name": "山东高速",
+          "weight": 0.305
+        },
+        {
+          "code": "600373",
+          "quoteCode": "600373",
+          "market": 1,
+          "name": "中文传媒",
+          "weight": 0.194
+        },
+        {
+          "code": "600398",
+          "quoteCode": "600398",
+          "market": 1,
+          "name": "海澜之家",
+          "weight": 0.6
+        },
+        {
+          "code": "600461",
+          "quoteCode": "600461",
+          "market": 1,
+          "name": "洪城环境",
+          "weight": 0.255
+        },
+        {
+          "code": "600546",
+          "quoteCode": "600546",
+          "market": 1,
+          "name": "山煤国际",
+          "weight": 0.465
+        },
+        {
+          "code": "600566",
+          "quoteCode": "600566",
+          "market": 1,
+          "name": "济川药业",
+          "weight": 0.381
+        },
+        {
+          "code": "600737",
+          "quoteCode": "600737",
+          "market": 1,
+          "name": "中粮糖业",
+          "weight": 0.531
+        },
+        {
+          "code": "600757",
+          "quoteCode": "600757",
+          "market": 1,
+          "name": "长江传媒",
+          "weight": 0.187
+        },
+        {
+          "code": "600863",
+          "quoteCode": "600863",
+          "market": 1,
+          "name": "华能蒙电",
+          "weight": 0.629
+        },
+        {
+          "code": "600887",
+          "quoteCode": "600887",
+          "market": 1,
+          "name": "伊利股份",
+          "weight": 6.946
+        },
+        {
+          "code": "600901",
+          "quoteCode": "600901",
+          "market": 1,
+          "name": "江苏金租",
+          "weight": 0.661
+        },
+        {
+          "code": "600938",
+          "quoteCode": "600938",
+          "market": 1,
+          "name": "中国海油",
+          "weight": 3.206
+        },
+        {
+          "code": "600941",
+          "quoteCode": "600941",
+          "market": 1,
+          "name": "中国移动",
+          "weight": 3.373
+        },
+        {
+          "code": "600971",
+          "quoteCode": "600971",
+          "market": 1,
+          "name": "恒源煤电",
+          "weight": 0.172
+        },
+        {
+          "code": "600985",
+          "quoteCode": "600985",
+          "market": 1,
+          "name": "淮北矿业",
+          "weight": 0.594
+        },
+        {
+          "code": "601000",
+          "quoteCode": "601000",
+          "market": 1,
+          "name": "唐山港",
+          "weight": 0.586
+        },
+        {
+          "code": "601001",
+          "quoteCode": "601001",
+          "market": 1,
+          "name": "晋控煤业",
+          "weight": 0.506
+        },
+        {
+          "code": "601006",
+          "quoteCode": "601006",
+          "market": 1,
+          "name": "大秦铁路",
+          "weight": 2.286
+        },
+        {
+          "code": "601088",
+          "quoteCode": "601088",
+          "market": 1,
+          "name": "中国神华",
+          "weight": 5.918
+        },
+        {
+          "code": "601098",
+          "quoteCode": "601098",
+          "market": 1,
+          "name": "中南传媒",
+          "weight": 0.307
+        },
+        {
+          "code": "601101",
+          "quoteCode": "601101",
+          "market": 1,
+          "name": "昊华能源",
+          "weight": 0.259
+        },
+        {
+          "code": "601126",
+          "quoteCode": "601126",
+          "market": 1,
+          "name": "四方股份",
+          "weight": 0.49
+        },
+        {
+          "code": "601168",
+          "quoteCode": "601168",
+          "market": 1,
+          "name": "西部矿业",
+          "weight": 2.03
+        },
+        {
+          "code": "601216",
+          "quoteCode": "601216",
+          "market": 1,
+          "name": "君正集团",
+          "weight": 0.618
+        },
+        {
+          "code": "601225",
+          "quoteCode": "601225",
+          "market": 1,
+          "name": "陕西煤业",
+          "weight": 4.289
+        },
+        {
+          "code": "601318",
+          "quoteCode": "601318",
+          "market": 1,
+          "name": "中国平安",
+          "weight": 6.516
+        },
+        {
+          "code": "601369",
+          "quoteCode": "601369",
+          "market": 1,
+          "name": "陕鼓动力",
+          "weight": 0.202
+        },
+        {
+          "code": "601598",
+          "quoteCode": "601598",
+          "market": 1,
+          "name": "中国外运",
+          "weight": 0.417
+        },
+        {
+          "code": "601666",
+          "quoteCode": "601666",
+          "market": 1,
+          "name": "平煤股份",
+          "weight": 0.469
+        },
+        {
+          "code": "601699",
+          "quoteCode": "601699",
+          "market": 1,
+          "name": "潞安环能",
+          "weight": 0.68
+        },
+        {
+          "code": "601717",
+          "quoteCode": "601717",
+          "market": 1,
+          "name": "中创智领",
+          "weight": 0.587
+        },
+        {
+          "code": "601857",
+          "quoteCode": "601857",
+          "market": 1,
+          "name": "中国石油",
+          "weight": 6.863
+        },
+        {
+          "code": "601919",
+          "quoteCode": "601919",
+          "market": 1,
+          "name": "中远海控",
+          "weight": 4.263
+        },
+        {
+          "code": "601928",
+          "quoteCode": "601928",
+          "market": 1,
+          "name": "凤凰传媒",
+          "weight": 0.256
+        },
+        {
+          "code": "603128",
+          "quoteCode": "603128",
+          "market": 1,
+          "name": "华贸物流",
+          "weight": 0.145
+        },
+        {
+          "code": "603508",
+          "quoteCode": "603508",
+          "market": 1,
+          "name": "思维列控",
+          "weight": 0.147
+        },
+        {
+          "code": "603565",
+          "quoteCode": "603565",
+          "market": 1,
+          "name": "中谷物流",
+          "weight": 0.562
+        },
+        {
+          "code": "603788",
+          "quoteCode": "603788",
+          "market": 1,
+          "name": "宁波高发",
+          "weight": 0.054
+        },
+        {
+          "code": "603855",
+          "quoteCode": "603855",
+          "market": 1,
+          "name": "华荣股份",
+          "weight": 0.121
+        },
+        {
+          "code": "603967",
+          "quoteCode": "603967",
+          "market": 1,
+          "name": "中创物流",
+          "weight": 0.07
+        },
+        {
+          "code": "605599",
+          "quoteCode": "605599",
+          "market": 1,
+          "name": "菜百股份",
+          "weight": 0.169
+        }
+      ],
+      "sourceUrl": "https://oss-ch.csindex.com.cn/static/html/csindex/public/uploads/file/autofile/closeweight/H30366closeweight.xls"
+    }
+  ]
+}

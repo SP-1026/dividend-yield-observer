@@ -1,0 +1,152 @@
+{
+  "records": [
+    {
+      "code": "000015",
+      "name": "上证红利指数",
+      "windcode": "000015.SH",
+      "launchDate": "2005-01-04",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "000151",
+      "name": "上证国有企业红利指数",
+      "windcode": "000151.SH",
+      "launchDate": "2012-07-20",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "000821",
+      "name": "沪深300红利指数",
+      "windcode": "000821.CSI",
+      "launchDate": "2012-07-20",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "000825",
+      "name": "中证中央企业红利指数",
+      "windcode": "000825.CSI",
+      "launchDate": "2012-07-20",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "000922",
+      "name": "中证红利指数",
+      "windcode": "000922.CSI",
+      "launchDate": "2008-05-26",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "930740",
+      "name": "沪深300红利低波动指数",
+      "windcode": "930740.CSI",
+      "launchDate": "2018-12-04",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "930955",
+      "name": "中证红利低波动100指数",
+      "windcode": "930955.CSI",
+      "launchDate": "2017-05-26",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "H11140",
+      "name": "中证香港红利指数",
+      "windcode": "H11140.CSI",
+      "launchDate": "2009-07-23",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "H30269",
+      "name": "中证红利低波动指数",
+      "windcode": "H30269.CSI",
+      "launchDate": "2013-12-19",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "931132",
+      "name": "中证诚通央企红利指数",
+      "windcode": "931132.CSI",
+      "launchDate": "2023-05-04",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "931233",
+      "name": "中证港股通央企红利指数",
+      "windcode": "931233.CSI",
+      "launchDate": "2017-06-28",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "931722",
+      "name": "中证国新港股通央企红利指数",
+      "windcode": "931722.CSI",
+      "launchDate": "2023-09-13",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "932315",
+      "name": "中证全指红利质量指数",
+      "windcode": "932315.CSI",
+      "launchDate": "2024-07-08",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "932422",
+      "name": "中证A500红利低波动指数",
+      "windcode": "932422.CSI",
+      "launchDate": "2025-04-09",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "H30270",
+      "name": "中证红利价值指数",
+      "windcode": "H30270.CSI",
+      "launchDate": "2013-12-19",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "H50040",
+      "name": "上证红利低波动指数",
+      "windcode": "H50040.CSI",
+      "launchDate": "2014-03-21",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "930914",
+      "name": "中证港股通高股息投资指数",
+      "windcode": "930914.CSI",
+      "launchDate": "2016-11-25",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "932039",
+      "name": "中证国新央企股东回报指数",
+      "windcode": "932039.CSI",
+      "launchDate": "2022-11-16",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "930839",
+      "name": "中证港股通高股息精选指数",
+      "windcode": "930839.CSI",
+      "launchDate": "2016-06-08",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "932305",
+      "name": "中证智选高股息策略指数",
+      "windcode": "932305.CSI",
+      "launchDate": "2024-09-30",
+      "source": "Wind get_index_basicinfo"
+    },
+    {
+      "code": "H30366",
+      "name": "中证高股息策略指数",
+      "windcode": "H30366.CSI",
+      "launchDate": "2014-07-21",
+      "source": "Wind get_index_basicinfo"
+    }
+  ],
+  "failures": []
+}
